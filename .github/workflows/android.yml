@@ -29,33 +29,37 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Install dependencies
-        run: npm install --legacy-peer-deps
-
-      - name: Install Capacitor
-        run: npm install --legacy-peer-deps @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
+      - name: Install app and Android dependencies
+        run: >-
+          npm install
+          --legacy-peer-deps
+          --no-audit
+          --no-fund
+          --no-save
+          @capacitor/core@6
+          @capacitor/cli@6
+          @capacitor/android@6
+          esbuild@^0.28.0
 
       - name: Build web app
         run: npm run build
 
-      - name: Create Capacitor config
+      - name: Create Capacitor JSON config
         run: |
-          cat > capacitor.config.ts <<'EOF'
-          import type { CapacitorConfig } from '@capacitor/cli';
-
-          const config: CapacitorConfig = {
-            appId: 'com.xgotv0dev.mysweetbaby',
-            appName: 'My Sweet Baby',
-            webDir: 'dist',
-          };
-
-          export default config;
+          rm -f capacitor.config.ts capacitor.config.js capacitor.config.mjs capacitor.config.cjs
+          cat > capacitor.config.json <<'EOF'
+          {
+            "appId": "com.xgotv0dev.mysweetbaby",
+            "appName": "My Sweet Baby",
+            "webDir": "dist"
+          }
           EOF
 
-      - name: Create Android platform
-        run: |
-          test -d android || npx cap add android
-          npx cap sync android
+      - name: Add Android platform
+        run: ./node_modules/.bin/cap add android
+
+      - name: Sync Capacitor
+        run: ./node_modules/.bin/cap sync android
 
       - name: Build debug APK
         working-directory: android
