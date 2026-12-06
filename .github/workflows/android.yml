@@ -5,32 +5,39 @@ on:
   push:
     branches: [main, master]
 
+permissions:
+  contents: read
+
 jobs:
   build-apk:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
-          cache: gradle
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Java
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
 
       - name: Install dependencies
-        run: npm install --legacy-peer-deps @capacitor/core@6 @capacitor/android@6 @capacitor/cli@6
-
-      - name: Add Vite build script if missing
-        run: npm pkg set scripts.build="vite build"
+        run: npm install --legacy-peer-deps
 
       - name: Build web app
         run: npm run build
 
-      - name: Install and initialize Capacitor
+      - name: Add Android platform
         run: |
-          npm install @capacitor/core @capacitor/android @capacitor/cli
-          npx cap init "رفيق الطفل" "com.xgotv0dev.mySweetBaby" --web-dir=dist
           npx cap add android
           npx cap sync android
 
-      - name: Build debug APK
+      - name: Build APK
         working-directory: android
         run: |
           chmod +x gradlew
