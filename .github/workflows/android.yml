@@ -32,14 +32,25 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
-      - name: Install compatible Capacitor packages
+      - name: Install Capacitor
         run: npm install --legacy-peer-deps @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
 
       - name: Build web app
         run: npm run build
 
-      - name: Initialize Capacitor
-        run: npx cap init "My Sweet Baby" "com.xgotv0dev.mysweetbaby" --web-dir=dist
+      - name: Create Capacitor config
+        run: |
+          cat > capacitor.config.ts <<'EOF'
+          import type { CapacitorConfig } from '@capacitor/cli';
+
+          const config: CapacitorConfig = {
+            appId: 'com.xgotv0dev.mysweetbaby',
+            appName: 'My Sweet Baby',
+            webDir: 'dist',
+          };
+
+          export default config;
+          EOF
 
       - name: Create Android platform
         run: |
