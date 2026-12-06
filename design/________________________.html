@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مركز الإشعارات والتنبيهات - رفيق الطفل</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#5a4300",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-error": "#690005",
+            "on-surface": "#dfe2ef",
+            "error-container": "#93000a",
+            "on-tertiary": "#003824",
+            "surface-container-lowest": "#0a0e17",
+            "secondary-fixed-dim": "#7bd0ff",
+            "on-primary-fixed": "#251a00",
+            "secondary-fixed": "#c4e7ff",
+            "surface-variant": "#31353f",
+            "on-surface-variant": "#d3c5ac",
+            "on-secondary": "#00354a",
+            "background": "#0f131c",
+            "secondary-container": "#00a6e0",
+            "tertiary-container": "#40d399",
+            "tertiary-fixed-dim": "#4edea3",
+            "primary-container": "#eab308",
+            "inverse-surface": "#dfe2ef",
+            "on-tertiary-fixed": "#002113",
+            "outline": "#9b8f79",
+            "surface-container-low": "#181b25",
+            "primary-fixed-dim": "#f7be1d",
+            "inverse-on-surface": "#2c303a",
+            "on-error-container": "#ffdad6",
+            "surface-bright": "#353943",
+            "surface-container-high": "#262a34",
+            "tertiary": "#62f0b3",
+            "tertiary-fixed": "#6ffbbe",
+            "on-secondary-container": "#00374d",
+            "surface": "#0f131c",
+            "primary": "#ffd165",
+            "surface-dim": "#0f131c",
+            "on-secondary-fixed": "#001e2c",
+            "surface-container": "#1c1f29",
+            "surface-container-highest": "#31353f",
+            "on-tertiary-fixed-variant": "#005236",
+            "outline-variant": "#4f4633",
+            "secondary": "#7bd0ff",
+            "primary-fixed": "#ffdf9a",
+            "error": "#ffb4ab",
+            "on-primary": "#3f2e00",
+            "on-background": "#dfe2ef",
+            "inverse-primary": "#785a00",
+            "on-tertiary-container": "#00563a",
+            "on-primary-container": "#604700",
+            "surface-tint": "#f7be1d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "gutter": "0.75rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-md": ["IBM Plex Sans Arabic"],
+            "label-lg": ["IBM Plex Sans Arabic"],
+            "title-md": ["IBM Plex Sans Arabic"],
+            "body-lg": ["IBM Plex Sans Arabic"],
+            "headline-sm": ["Cairo"],
+            "headline-md": ["Cairo"],
+            "label-sm": ["IBM Plex Sans Arabic"],
+            "headline-lg": ["Cairo"],
+            "body-sm": ["IBM Plex Sans Arabic"],
+            "body-md": ["IBM Plex Sans Arabic"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen pb-28 antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 bg-surface-container-low dark:bg-surface-container-low flex justify-between items-center w-full px-5 py-3">
+<div class="flex items-center gap-3">
+<div class="relative w-10 h-10 rounded-full overflow-hidden ring-1 ring-outline-variant/40 shrink-0">
+<img alt="صورة المستفيد" class="w-full h-full object-cover" data-alt="A serene, warm portrait of a smiling Arab mother holding her sleeping infant in soft, low-key golden evening light. The background features deep midnight slate tones with subtle champagne gold highlights, matching a minimalist, nocturnal-friendly luxury dark-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjyiN6MfcDyCxXFfiONrmsbqnrSIDGKeb5XaRUy-11EhiI-GjEax-t0Y9ZaaJdZqL4elN_aWf58UhQBlWLWjacfqJL2IDeyj5RqOQotfQcQ-zSr8t6exiNY-0FjsWQ7MFH8SpSPTVkQvC-OmV0w3VJ294iYsxBDjlAg02LnXDnbcTXkFHXgukSBaMKwwUiX_p8675cpx3kIfgq-WRcRjNnygQ7E5Kx8NZSQIj6HvY"/>
+</div>
+<span class="text-headline-md font-headline-md text-primary dark:text-primary tracking-tight">رفيق الطفل</span>
+</div>
+<button aria-label="الإشعارات" class="relative p-2 rounded-full bg-surface-container-high text-primary dark:text-primary font-bold hover:bg-surface-container-high dark:hover:bg-surface-container-high active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined" data-icon="notifications" data-weight="fill" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error"></span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="max-w-3xl mx-auto px-margin pt-space-md space-y-space-lg">
+<!-- Page Header & Quick Action -->
+<section class="flex items-end justify-between gap-3">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">مركز الإشعارات والتنبيهات</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">متابعة فورية للمواعيد الطبية، الجرعات، والمخزون الأساسي</p>
+</div>
+<button class="shrink-0 flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surface-container text-primary font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all duration-200 border border-outline-variant/30" id="mark-all-read-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="done_all">done_all</span>
+<span>تحديد الكل كمقروء</span>
+</button>
+</section>
+<!-- Filter Bar -->
+<section aria-label="تصفية التنبيهات" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary-container transition-all duration-200 active:scale-95" data-filter="all" type="button">
+        الكل
+      </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/30 hover:bg-surface-container-high transition-all duration-200 active:scale-95" data-filter="urgent" type="button">
+        عاجل
+      </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/30 hover:bg-surface-container-high transition-all duration-200 active:scale-95" data-filter="medical" type="button">
+        طبي
+      </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/30 hover:bg-surface-container-high transition-all duration-200 active:scale-95" data-filter="inventory" type="button">
+        مخزون
+      </button>
+</section>
+<!-- Alerts Bento / Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-gutter" id="alerts-grid">
+<!-- Card 1: تنبيه نفاد حليب الأطفال (عاجل + مخزون) -->
+<article class="alert-card bg-surface-container rounded-xl p-5 border border-outline-variant/40 flex flex-col justify-between gap-4 transition-all duration-200 hover:bg-surface-container-high" data-category="urgent inventory">
+<div class="space-y-3">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-error-container/30 text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-error-container/40 text-error font-label-sm text-label-sm">عاجل</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">مخزون</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface mt-1.5">تنبيه نفاد حليب الأطفال</h2>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">منذ ١٥ د</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            الكمية المتبقية من حليب الأطفال (المرحلة ١) تكفي ليوم واحد فقط بناءً على معدل الرضعات اليومي.
+          </p>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 flex items-center justify-center gap-2 h-11 px-4 rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all duration-200" onclick="handleQuickAction(this, 'تمت الإضافة لقائمة التسوق')" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="add_shopping_cart">add_shopping_cart</span>
+<span>طلب الآن</span>
+</button>
+<button class="h-11 px-4 rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg border border-outline-variant/30 hover:bg-surface-bright active:scale-95 transition-all duration-200" onclick="dismissCard(this)" type="button">
+            تأجيل
+          </button>
+</div>
+</article>
+<!-- Card 2: تذكير جرعة دواء (عاجل + طبي) -->
+<article class="alert-card bg-surface-container rounded-xl p-5 border border-outline-variant/40 flex flex-col justify-between gap-4 transition-all duration-200 hover:bg-surface-container-high" data-category="urgent medical">
+<div class="space-y-3">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-primary-container/20 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="medication">medication</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-error-container/40 text-error font-label-sm text-label-sm">عاجل</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">طبي</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface mt-1.5">تذكير جرعة دواء</h2>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary shrink-0">الآن</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            موعد جرعة فيتامين د (٤٠٠ وحدة دولية) - ٢.٥ مل، يُفضّل إعطاؤها بعد الرضعة الصباحية مباشرة.
+          </p>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 flex items-center justify-center gap-2 h-11 px-4 rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all duration-200" onclick="handleQuickAction(this, 'تم تسجيل الجرعة بنجاح')" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="check_circle">check_circle</span>
+<span>تم إعطاء الجرعة</span>
+</button>
+<button class="h-11 px-4 rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg border border-outline-variant/30 hover:bg-surface-bright active:scale-95 transition-all duration-200" onclick="dismissCard(this)" type="button">
+            تذكير لاحقاً
+          </button>
+</div>
+</article>
+<!-- Card 3: موعد تطعيم قادم بعد 4 أيام (طبي) -->
+<article class="alert-card bg-surface-container rounded-xl p-5 border border-outline-variant/40 flex flex-col justify-between gap-4 transition-all duration-200 hover:bg-surface-container-high" data-category="medical">
+<div class="space-y-3">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-tertiary-container/20 text-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="vaccines">vaccines</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">طبي</span>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-container/20 text-tertiary font-label-sm text-label-sm">بعد ٤ أيام</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface mt-1.5">موعد تطعيم قادم بعد ٤ أيام</h2>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">الخميس</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            تطعيم الشهر الرابع الأساسي (الخماسي + شلل الأطفال) في مركز الرعاية الأولية الساعة ١٠:٠٠ صباحاً.
+          </p>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 flex items-center justify-center gap-2 h-11 px-4 rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg border border-outline-variant/40 hover:bg-surface-bright active:scale-95 transition-all duration-200" onclick="handleQuickAction(this, 'تم تأكيد الموعد في التقويم')" type="button">
+<span class="material-symbols-outlined text-[20px] text-primary" data-icon="calendar_month">calendar_month</span>
+<span>تأكيد الموعد</span>
+</button>
+<button class="h-11 px-4 rounded-xl bg-surface-container-low text-primary font-label-lg text-label-lg hover:bg-surface-container-high active:scale-95 transition-all duration-200" onclick="handleQuickAction(this, 'تم عرض تفاصيل التطعيم')" type="button">
+            التفاصيل
+          </button>
+</div>
+</article>
+<!-- Card 4: موعد مراجعة طبيب الأطفال (طبي) -->
+<article class="alert-card bg-surface-container rounded-xl p-5 border border-outline-variant/40 flex flex-col justify-between gap-4 transition-all duration-200 hover:bg-surface-container-high" data-category="medical">
+<div class="space-y-3">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-secondary-container/20 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="stethoscope">stethoscope</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm">طبي</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface mt-1.5">موعد مراجعة طبيب الأطفال</h2>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">الأسبوع القادم</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            فحص النمو الدوري وقياس الوزن والطول مع د. سارة المنصور - عيادة الأطفال التخصصية، الساعة ٤:٣٠ مساءً.
+          </p>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 flex items-center justify-center gap-2 h-11 px-4 rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg border border-outline-variant/40 hover:bg-surface-bright active:scale-95 transition-all duration-200" onclick="handleQuickAction(this, 'تمت إضافة الموعد للتقويم')" type="button">
+<span class="material-symbols-outlined text-[20px] text-secondary" data-icon="schedule">schedule</span>
+<span>إضافة للتقويم</span>
+</button>
+<button class="h-11 px-4 rounded-xl bg-surface-container-low text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-high active:scale-95 transition-all duration-200" onclick="dismissCard(this)" type="button">
+            إلغاء
+          </button>
+</div>
+</article>
+</section>
+<!-- Empty State (Hidden by default) -->
+<div class="hidden flex-col items-center justify-center py-12 text-center bg-surface-container-low rounded-xl border border-outline-variant/20" id="empty-state">
+<span class="material-symbols-outlined text-[48px] text-on-surface-variant/50 mb-3" data-icon="notifications_off">notifications_off</span>
+<p class="font-title-md text-title-md text-on-surface">لا توجد تنبيهات في هذا التصنيف</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">جميع المهام والتنبيهات محدثة</p>
+</div>
+</main>
+<!-- Toast Feedback -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-full bg-surface-container-highest text-on-surface font-label-lg text-label-lg shadow-lg border border-outline-variant/40" id="toast">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span id="toast-message"></span>
+</div>
+<!-- BottomNavBar -->
+<nav aria-label="التنقل السفلي" class="bg-surface-container dark:bg-surface-container shadow-lg dark:shadow-lg fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 rounded-xl hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 rounded-xl hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="child_care">child_care</span>
+<span class="text-label-sm font-label-sm mt-0.5">الرعاية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 rounded-xl hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+<span class="text-label-sm font-label-sm mt-0.5">السجل الطبي</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 rounded-xl hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="text-label-sm font-label-sm mt-0.5">الميزانية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1.5 rounded-xl hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+<span class="text-label-sm font-label-sm mt-0.5">الذكريات</span>
+</a>
+</nav>
+<script>
+    const filterChips = document.querySelectorAll('.filter-chip');
+    const alertCards = document.querySelectorAll('.alert-card');
+    const emptyState = document.getElementById('empty-state');
+    const toast = document.getElementById('toast');
+    const toastMessage = document.getElementById('toast-message');
+    const markAllReadBtn = document.getElementById('mark-all-read-btn');
+
+    function showToast(message) {
+      toastMessage.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2600);
+    }
+
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        const filter = chip.getAttribute('data-filter');
+
+        filterChips.forEach(c => {
+          c.classList.remove('bg-primary-container', 'text-on-primary-container');
+          c.classList.add('bg-surface-container', 'text-on-surface-variant', 'border', 'border-outline-variant/30');
+        });
+        chip.classList.add('bg-primary-container', 'text-on-primary-container');
+        chip.classList.remove('bg-surface-container', 'text-on-surface-variant', 'border', 'border-outline-variant/30');
+
+        let visibleCount = 0;
+        alertCards.forEach(card => {
+          const categories = card.getAttribute('data-category').split(' ');
+          if (filter === 'all' || categories.includes(filter)) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        if (visibleCount === 0) {
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+        } else {
+          emptyState.classList.add('hidden');
+          emptyState.classList.remove('flex');
+        }
+      });
+    });
+
+    function handleQuickAction(button, message) {
+      const card = button.closest('.alert-card');
+      card.classList.add('opacity-60');
+      showToast(message);
+    }
+
+    function dismissCard(button) {
+      const card = button.closest('.alert-card');
+      card.classList.add('hidden');
+      showToast('تم إخفاء التنبيه');
+    }
+
+    markAllReadBtn.addEventListener('click', () => {
+      alertCards.forEach(card => card.classList.add('opacity-75'));
+      showToast('تم تحديد جميع التنبيهات كمقروءة');
+    });
+  </script>
+</body></html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>إضافة وتعديل الموعد - رفيق الطفل</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#5a4300",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-error": "#690005",
+            "on-surface": "#dfe2ef",
+            "error-container": "#93000a",
+            "on-tertiary": "#003824",
+            "surface-container-lowest": "#0a0e17",
+            "secondary-fixed-dim": "#7bd0ff",
+            "on-primary-fixed": "#251a00",
+            "secondary-fixed": "#c4e7ff",
+            "surface-variant": "#31353f",
+            "on-surface-variant": "#d3c5ac",
+            "on-secondary": "#00354a",
+            "background": "#0f131c",
+            "secondary-container": "#00a6e0",
+            "tertiary-container": "#40d399",
+            "tertiary-fixed-dim": "#4edea3",
+            "primary-container": "#eab308",
+            "inverse-surface": "#dfe2ef",
+            "on-tertiary-fixed": "#002113",
+            "outline": "#9b8f79",
+            "surface-container-low": "#181b25",
+            "primary-fixed-dim": "#f7be1d",
+            "inverse-on-surface": "#2c303a",
+            "on-error-container": "#ffdad6",
+            "surface-bright": "#353943",
+            "surface-container-high": "#262a34",
+            "tertiary": "#62f0b3",
+            "tertiary-fixed": "#6ffbbe",
+            "on-secondary-container": "#00374d",
+            "surface": "#0f131c",
+            "primary": "#ffd165",
+            "surface-dim": "#0f131c",
+            "on-secondary-fixed": "#001e2c",
+            "surface-container": "#1c1f29",
+            "surface-container-highest": "#31353f",
+            "on-tertiary-fixed-variant": "#005236",
+            "outline-variant": "#4f4633",
+            "secondary": "#7bd0ff",
+            "primary-fixed": "#ffdf9a",
+            "error": "#ffb4ab",
+            "on-primary": "#3f2e00",
+            "on-background": "#dfe2ef",
+            "inverse-primary": "#785a00",
+            "on-tertiary-container": "#00563a",
+            "on-primary-container": "#604700",
+            "surface-tint": "#f7be1d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "gutter": "0.75rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-md": ["IBM Plex Sans Arabic"],
+            "label-lg": ["IBM Plex Sans Arabic"],
+            "title-md": ["IBM Plex Sans Arabic"],
+            "body-lg": ["IBM Plex Sans Arabic"],
+            "headline-sm": ["Cairo"],
+            "headline-md": ["Cairo"],
+            "label-sm": ["IBM Plex Sans Arabic"],
+            "headline-lg": ["Cairo"],
+            "body-sm": ["IBM Plex Sans Arabic"],
+            "body-md": ["IBM Plex Sans Arabic"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      background-color: #0f131c;
+      color: #dfe2ef;
+      font-family: "IBM Plex Sans Arabic", sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    input[type="date"]::-webkit-calendar-picker-indicator,
+    input[type="time"]::-webkit-calendar-picker-indicator {
+      filter: invert(0.85) sepia(0.2) saturate(2) hue-rotate(10deg);
+      cursor: pointer;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col items-center">
+<div class="w-full max-w-2xl min-h-screen flex flex-col bg-background relative">
+<header class="sticky top-0 z-30 bg-surface-container-low/95 backdrop-blur-md px-5 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button aria-label="إغلاق" class="w-10 h-10 rounded-xl bg-surface-container-high border border-outline-variant/30 flex items-center justify-center text-on-surface hover:bg-surface-container-highest active:scale-95 transition-all" onclick="window.history.back()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface">إضافة وتعديل الموعد</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">السجل الطبي والمتابعة الأسرية</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full bg-primary/15 text-primary font-label-sm text-label-sm border border-primary/20">
+        رفيق الطفل
+      </span>
+</header>
+<main class="flex-1 px-5 py-5 pb-32 space-y-6">
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<label class="font-title-md text-title-md text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">family_restroom</span>
+<span>المستفيد</span>
+</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">اختر فرد العائلة</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="beneficiary-grid">
+<button class="beneficiary-btn active-beneficiary flex items-center gap-3 p-3.5 rounded-xl bg-primary-container text-on-primary-fixed border border-primary transition-all active:scale-95" data-beneficiary="آدم" type="button">
+<div class="w-9 h-9 rounded-full bg-on-primary-fixed/15 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">child_care</span>
+</div>
+<span class="font-label-lg text-label-lg">آدم</span>
+</button>
+<button class="beneficiary-btn flex items-center gap-3 p-3.5 rounded-xl bg-surface-container text-on-surface border border-outline-variant/30 hover:bg-surface-container-high transition-all active:scale-95" data-beneficiary="ليلى" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">face_3</span>
+</div>
+<span class="font-label-lg text-label-lg">ليلى</span>
+</button>
+<button class="beneficiary-btn flex items-center gap-3 p-3.5 rounded-xl bg-surface-container text-on-surface border border-outline-variant/30 hover:bg-surface-container-high transition-all active:scale-95" data-beneficiary="الأب" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">man</span>
+</div>
+<span class="font-label-lg text-label-lg">الأب</span>
+</button>
+<button class="beneficiary-btn flex items-center gap-3 p-3.5 rounded-xl bg-surface-container text-on-surface border border-outline-variant/30 hover:bg-surface-container-high transition-all active:scale-95" data-beneficiary="الأم" type="button">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">woman</span>
+</div>
+<span class="font-label-lg text-label-lg">الأم</span>
+</button>
+</div>
+</section>
+<section class="bg-surface-container rounded-2xl p-4 sm:p-5 border border-outline-variant/30 space-y-4">
+<label class="font-title-md text-title-md text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">medical_services</span>
+<span>نوع الزيارة</span>
+</label>
+<div class="grid grid-cols-3 gap-2.5">
+<button class="visit-cat-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-xl bg-primary-container/15 text-primary border border-primary/50 transition-all active:scale-95" data-visit-category="doctor" type="button">
+<span class="material-symbols-outlined text-[22px]">stethoscope</span>
+<span class="font-label-lg text-label-lg">طبيب</span>
+</button>
+<button class="visit-cat-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-xl bg-surface-container-low text-on-surface-variant border border-outline-variant/30 hover:bg-surface-container-high transition-all active:scale-95" data-visit-category="labs" type="button">
+<span class="material-symbols-outlined text-[22px]">biotech</span>
+<span class="font-label-lg text-label-lg">تحاليل</span>
+</button>
+<button class="visit-cat-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-xl bg-surface-container-low text-on-surface-variant border border-outline-variant/30 hover:bg-surface-container-high transition-all active:scale-95" data-visit-category="other" type="button">
+<span class="material-symbols-outlined text-[22px]">edit_note</span>
+<span class="font-label-lg text-label-lg">أخرى</span>
+</button>
+</div>
+<div class="visit-sub-panel flex items-center gap-2.5 pt-1" id="sub-doctor">
+<span class="font-label-md text-label-md text-on-surface-variant shrink-0">تفصيل الزيارة:</span>
+<div class="flex gap-2 flex-1">
+<button class="sub-opt-btn flex-1 py-2 px-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg transition-all" data-sub="كشف" type="button">كشف</button>
+<button class="sub-opt-btn flex-1 py-2 px-3 rounded-lg bg-surface-container-low text-on-surface-variant border border-outline-variant/30 font-label-lg text-label-lg hover:bg-surface-container-high transition-all" data-sub="مراجعة" type="button">مراجعة</button>
+</div>
+</div>
+<div class="visit-sub-panel hidden flex items-center gap-2.5 pt-1" id="sub-labs">
+<span class="font-label-md text-label-md text-on-surface-variant shrink-0">نوع الإجراء:</span>
+<div class="flex gap-2 flex-1">
+<button class="sub-opt-btn flex-1 py-2 px-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg transition-all" data-sub="سحب" type="button">سحب</button>
+<button class="sub-opt-btn flex-1 py-2 px-3 rounded-lg bg-surface-container-low text-on-surface-variant border border-outline-variant/30 font-label-lg text-label-lg hover:bg-surface-container-high transition-all" data-sub="استلام" type="button">استلام</button>
+</div>
+</div>
+<div class="visit-sub-panel hidden pt-1" id="sub-other">
+<input class="w-full h-12 px-4 rounded-xl bg-surface-container-lowest border border-outline-variant/40 text-on-surface placeholder-on-surface-variant/60 font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="custom-visit-input" placeholder="اكتب نوع الزيارة المخصص (مثال: جلسة علاج طبيعي، تطعيم)..." type="text"/>
+</div>
+</section>
+<section class="bg-surface-container rounded-2xl p-4 sm:p-5 border border-outline-variant/30 space-y-4">
+<div class="space-y-2">
+<label class="font-label-lg text-label-lg text-on-surface block" for="appointment-title">عنوان الموعد</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">title</span>
+<input class="w-full h-12 pr-11 pl-4 rounded-xl bg-surface-container-lowest border border-outline-variant/40 text-on-surface placeholder-on-surface-variant/60 font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="appointment-title" placeholder="أدخل عنوان الموعد..." type="text" value="فحص نمو دوري - عيادة الأطفال"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-lg text-label-lg text-on-surface block" for="appointment-location">المكان / العيادة</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">location_on</span>
+<input class="w-full h-12 pr-11 pl-4 rounded-xl bg-surface-container-lowest border border-outline-variant/40 text-on-surface placeholder-on-surface-variant/60 font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="appointment-location" placeholder="اسم المستشفى، العيادة أو المختبر..." type="text" value="مركز الرعاية التخصصي - الدور الثاني"/>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="bg-surface-container rounded-2xl p-4 border border-outline-variant/30 space-y-2">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-2" for="appointment-date">
+<span class="material-symbols-outlined text-primary text-[18px]">calendar_today</span>
+<span>التاريخ</span>
+</label>
+<input class="w-full h-12 px-3.5 rounded-xl bg-surface-container-lowest border border-outline-variant/40 text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="appointment-date" type="date" value="2025-05-18"/>
+</div>
+<div class="bg-surface-container rounded-2xl p-4 border border-outline-variant/30 space-y-2">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-2" for="appointment-time">
+<span class="material-symbols-outlined text-primary text-[18px]">schedule</span>
+<span>الوقت</span>
+</label>
+<input class="w-full h-12 px-3.5 rounded-xl bg-surface-container-lowest border border-outline-variant/40 text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="appointment-time" type="time" value="10:30"/>
+</div>
+</section>
+<section class="space-y-3">
+<label class="font-title-md text-title-md text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">event_available</span>
+<span>حالة الموعد</span>
+</label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="status-grid">
+<button class="status-btn flex items-center justify-center gap-2 py-2.5 px-3 rounded-full bg-secondary/15 text-secondary border border-secondary/40 font-label-lg text-label-lg transition-all active:scale-95" data-status="حجز قادم" type="button">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>حجز قادم</span>
+</button>
+<button class="status-btn flex items-center justify-center gap-2 py-2.5 px-3 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant/30 font-label-lg text-label-lg hover:bg-surface-container-high transition-all active:scale-95" data-status="تم" type="button">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span>تم</span>
+</button>
+<button class="status-btn flex items-center justify-center gap-2 py-2.5 px-3 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant/30 font-label-lg text-label-lg hover:bg-surface-container-high transition-all active:scale-95" data-status="مؤجل" type="button">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>مؤجل</span>
+</button>
+<button class="status-btn flex items-center justify-center gap-2 py-2.5 px-3 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant/30 font-label-lg text-label-lg hover:bg-surface-container-high transition-all active:scale-95" data-status="ملغي" type="button">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span>ملغي</span>
+</button>
+</div>
+</section>
+<section class="space-y-2">
+<label class="font-title-md text-title-md text-on-surface flex items-center gap-2" for="appointment-notes">
+<span class="material-symbols-outlined text-primary text-[20px]">notes</span>
+<span>ملاحظات</span>
+</label>
+<textarea class="w-full p-4 rounded-2xl bg-surface-container border border-outline-variant/30 text-on-surface placeholder-on-surface-variant/60 font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-none" id="appointment-notes" placeholder="أضف تعليمات الطبيب، متطلبات الصيام، أو الأسئلة التي تود طرحها..." rows="3"></textarea>
+</section>
+</main>
+<div class="fixed bottom-0 left-0 right-0 z-40 flex justify-center pointer-events-none">
+<div class="w-full max-w-2xl bg-surface-container-low/95 backdrop-blur-md px-5 py-4 border-t border-outline-variant/20 pointer-events-auto">
+<button class="w-full h-12 rounded-xl bg-primary-container text-on-primary-fixed font-headline-sm text-headline-sm flex items-center justify-center gap-2 shadow-lg hover:bg-primary active:scale-[0.98] transition-all" id="save-appointment-btn" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>حفظ الموعد</span>
+</button>
+</div>
+</div>
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-tertiary-container text-on-tertiary-fixed font-label-lg text-label-lg shadow-xl" id="toast-notification">
+<span class="material-symbols-outlined text-[20px]">task_alt</span>
+<span id="toast-text">تم حفظ الموعد بنجاح</span>
+</div>
+</div>
+<script>
+    const beneficiaryBtns = document.querySelectorAll('.beneficiary-btn');
+    beneficiaryBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        beneficiaryBtns.forEach(b => {
+          b.className = 'beneficiary-btn flex items-center gap-3 p-3.5 rounded-xl bg-surface-container text-on-surface border border-outline-variant/30 hover:bg-surface-container-high transition-all active:scale-95';
+          const iconWrap = b.querySelector('div');
+          iconWrap.className = 'w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 text-on-surface-variant';
+          const icon = b.querySelector('.material-symbols-outlined');
+          icon.style.fontVariationSettings = "'FILL' 0";
+        });
+        btn.className = 'beneficiary-btn active-beneficiary flex items-center gap-3 p-3.5 rounded-xl bg-primary-container text-on-primary-fixed border border-primary transition-all active:scale-95';
+        const activeWrap = btn.querySelector('div');
+        activeWrap.className = 'w-9 h-9 rounded-full bg-on-primary-fixed/15 flex items-center justify-center shrink-0';
+        const activeIcon = btn.querySelector('.material-symbols-outlined');
+        activeIcon.style.fontVariationSettings = "'FILL' 1";
+      });
+    });
+
+    const visitCatBtns = document.querySelectorAll('.visit-cat-btn');
+    const subPanels = {
+      doctor: document.getElementById('sub-doctor'),
+      labs: document.getElementById('sub-labs'),
+      other: document.getElementById('sub-other')
+    };
+
+    visitCatBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cat = btn.dataset.visitCategory;
+        visitCatBtns.forEach(b => {
+          b.className = 'visit-cat-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-xl bg-surface-container-low text-on-surface-variant border border-outline-variant/30 hover:bg-surface-container-high transition-all active:scale-95';
+        });
+        btn.className = 'visit-cat-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-xl bg-primary-container/15 text-primary border border-primary/50 transition-all active:scale-95';
+
+        Object.values(subPanels).forEach(panel => panel.classList.add('hidden'));
+        if (subPanels[cat]) {
+          subPanels[cat].classList.remove('hidden');
+        }
+      });
+    });
+
+    document.querySelectorAll('.visit-sub-panel').forEach(panel => {
+      const opts = panel.querySelectorAll('.sub-opt-btn');
+      opts.forEach(opt => {
+        opt.addEventListener('click', () => {
+          opts.forEach(o => {
+            o.className = 'sub-opt-btn flex-1 py-2 px-3 rounded-lg bg-surface-container-low text-on-surface-variant border border-outline-variant/30 font-label-lg text-label-lg hover:bg-surface-container-high transition-all';
+          });
+          opt.className = 'sub-opt-btn flex-1 py-2 px-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg transition-all';
+        });
+      });
+    });
+
+    const statusBtns = document.querySelectorAll('.status-btn');
+    const statusStyles = {
+      'حجز قادم': 'bg-secondary/15 text-secondary border-secondary/40',
+      'تم': 'bg-tertiary/15 text-tertiary border-tertiary/40',
+      'مؤجل': 'bg-primary/15 text-primary border-primary/40',
+      'ملغي': 'bg-error/15 text-error border-error/40'
+    };
+
+    statusBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        statusBtns.forEach(b => {
+          b.className = 'status-btn flex items-center justify-center gap-2 py-2.5 px-3 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant/30 font-label-lg text-label-lg hover:bg-surface-container-high transition-all active:scale-95';
+        });
+        const st = btn.dataset.status;
+        btn.className = `status-btn flex items-center justify-center gap-2 py-2.5 px-3 rounded-full border font-label-lg text-label-lg transition-all active:scale-95 ${statusStyles[st]}`;
+      });
+    });
+
+    const saveBtn = document.getElementById('save-appointment-btn');
+    const toast = document.getElementById('toast-notification');
+    saveBtn.addEventListener('click', () => {
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2600);
+    });
+  </script>
+</body></html>

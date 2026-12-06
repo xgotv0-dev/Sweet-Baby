@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>رفيق الطفل — ملف العائلة والإعدادات الشاملة</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#5a4300",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-error": "#690005",
+            "on-surface": "#dfe2ef",
+            "error-container": "#93000a",
+            "on-tertiary": "#003824",
+            "surface-container-lowest": "#0a0e17",
+            "secondary-fixed-dim": "#7bd0ff",
+            "on-primary-fixed": "#251a00",
+            "secondary-fixed": "#c4e7ff",
+            "surface-variant": "#31353f",
+            "on-surface-variant": "#d3c5ac",
+            "on-secondary": "#00354a",
+            "background": "#0f131c",
+            "secondary-container": "#00a6e0",
+            "tertiary-container": "#40d399",
+            "tertiary-fixed-dim": "#4edea3",
+            "primary-container": "#eab308",
+            "inverse-surface": "#dfe2ef",
+            "on-tertiary-fixed": "#002113",
+            "outline": "#9b8f79",
+            "surface-container-low": "#181b25",
+            "primary-fixed-dim": "#f7be1d",
+            "inverse-on-surface": "#2c303a",
+            "on-error-container": "#ffdad6",
+            "surface-bright": "#353943",
+            "surface-container-high": "#262a34",
+            "tertiary": "#62f0b3",
+            "tertiary-fixed": "#6ffbbe",
+            "on-secondary-container": "#00374d",
+            "surface": "#0f131c",
+            "primary": "#ffd165",
+            "surface-dim": "#0f131c",
+            "on-secondary-fixed": "#001e2c",
+            "surface-container": "#1c1f29",
+            "surface-container-highest": "#31353f",
+            "on-tertiary-fixed-variant": "#005236",
+            "outline-variant": "#4f4633",
+            "secondary": "#7bd0ff",
+            "primary-fixed": "#ffdf9a",
+            "error": "#ffb4ab",
+            "on-primary": "#3f2e00",
+            "on-background": "#dfe2ef",
+            "inverse-primary": "#785a00",
+            "on-tertiary-container": "#00563a",
+            "on-primary-container": "#604700",
+            "surface-tint": "#f7be1d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "gutter": "0.75rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-md": ["IBM Plex Sans Arabic"],
+            "label-lg": ["IBM Plex Sans Arabic"],
+            "title-md": ["IBM Plex Sans Arabic"],
+            "body-lg": ["IBM Plex Sans Arabic"],
+            "headline-sm": ["Cairo"],
+            "headline-md": ["Cairo"],
+            "label-sm": ["IBM Plex Sans Arabic"],
+            "headline-lg": ["Cairo"],
+            "body-sm": ["IBM Plex Sans Arabic"],
+            "body-md": ["IBM Plex Sans Arabic"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+      min-height: max(884px, 100dvh);
+    }
+    h1, h2, h3, .font-headline-sm, .font-headline-md, .font-headline-lg {
+      font-family: 'Cairo', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-fixed">
+<!-- TopAppBar (Shared Component) -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest/90 backdrop-blur-md border-b border-surface-variant">
+<div class="flex justify-between items-center w-full px-4 py-3 max-w-6xl mx-auto">
+<div class="flex items-center gap-3">
+<button aria-label="رجوع" class="w-10 h-10 rounded-xl bg-surface-container border border-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">child_care</span>
+<span class="text-headline-sm font-headline-sm font-bold tracking-tight text-primary">رفيق الطفل</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="الإشعارات" class="relative w-10 h-10 rounded-xl bg-surface-container border border-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2.5 left-2.5 w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-6 pb-16 space-y-6">
+<!-- Page Header & Quick Summary -->
+<section class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-surface-container-low border border-surface-variant rounded-2xl p-5">
+<div class="space-y-1.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">manage_accounts</span>
+<h1 class="font-headline-md text-headline-md text-on-surface">ملف العائلة والإعدادات الشاملة</h1>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">إدارة أفراد الأسرة، تخصيص المظهر الليلي، ونسخ السجلات الطبية والمالية احتياطياً.</p>
+</div>
+<div class="flex items-center gap-3 self-start md:self-auto">
+<div class="px-3.5 py-2 rounded-xl bg-surface-container border border-tertiary/30 flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-md text-label-md text-tertiary">متصل بالسحابة</span>
+</div>
+<button class="h-12 px-5 rounded-xl bg-primary-container text-on-primary-fixed font-label-lg text-label-lg flex items-center gap-2 hover:bg-primary active:scale-95 transition-all duration-200" id="openAddMemberBtn" type="button">
+<span class="material-symbols-outlined">person_add</span>
+<span>إضافة شخص جديد</span>
+</button>
+</div>
+</section>
+<!-- 3-Tab Navigation -->
+<nav aria-label="تبويبات الإعدادات" class="bg-surface-container-low border border-surface-variant rounded-2xl p-1.5 grid grid-cols-1 sm:grid-cols-3 gap-1.5">
+<button class="tab-btn h-12 rounded-xl px-4 flex items-center justify-center gap-2 font-label-lg text-label-lg bg-primary-container text-on-primary-fixed transition-all duration-200" data-tab="family" type="button">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">family_restroom</span>
+<span>ملف العائلة والأشخاص</span>
+</button>
+<button class="tab-btn h-12 rounded-xl px-4 flex items-center justify-center gap-2 font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200" data-tab="appearance" type="button">
+<span class="material-symbols-outlined">palette</span>
+<span>المظهر والإعدادات</span>
+</button>
+<button class="tab-btn h-12 rounded-xl px-4 flex items-center justify-center gap-2 font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200" data-tab="export" type="button">
+<span class="material-symbols-outlined">cloud_sync</span>
+<span>تصدير الملفات والمزامنة</span>
+</button>
+</nav>
+<!-- TAB 1: ملف العائلة والأشخاص -->
+<section class="tab-panel space-y-6" id="tab-family">
+<!-- Role Filter Chips -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant ml-2">تصنيف الأفراد:</span>
+<button class="h-8 px-3 rounded-lg bg-primary-container text-on-primary-fixed font-label-md text-label-md" type="button">الكل (5)</button>
+<button class="h-8 px-3 rounded-lg bg-surface-container border border-surface-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-colors" type="button">أب</button>
+<button class="h-8 px-3 rounded-lg bg-surface-container border border-surface-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-colors" type="button">أم</button>
+<button class="h-8 px-3 rounded-lg bg-surface-container border border-surface-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-colors" type="button">طفل</button>
+<button class="h-8 px-3 rounded-lg bg-surface-container border border-surface-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-colors" type="button">توأم</button>
+<button class="h-8 px-3 rounded-lg bg-surface-container border border-surface-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-colors" type="button">البيت</button>
+</div>
+<!-- Bento Grid of Registered Family Members -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+<!-- Member Card 1: الأم (Highlighted Active Caregiver) -->
+<article class="bg-surface-container border border-surface-variant border-r-4 border-r-primary-container rounded-2xl p-4 flex flex-col justify-between gap-4">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low border border-surface-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">face_3</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">سارة المنصور</h2>
+<span class="px-2 py-0.5 rounded-lg bg-primary-container/20 text-primary font-label-sm text-label-sm">أم</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">المشرف الرئيسي • <span class="text-tertiary">متصلة الآن</span></p>
+</div>
+</div>
+<button aria-label="تعديل" class="w-9 h-9 rounded-lg bg-surface-container-low border border-surface-variant flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary/50 transition-colors" type="button">
+<span class="material-symbols-outlined text-base">edit</span>
+</button>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-3 border-t border-surface-variant">
+<div class="bg-surface-container-low border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">الصلاحية</span>
+<span class="font-label-md text-label-md text-on-surface">تحكم كامل</span>
+</div>
+<div class="bg-surface-container-low border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">التنبيهات</span>
+<span class="font-label-md text-label-md text-tertiary">مفعّلة</span>
+</div>
+</div>
+</article>
+<!-- Member Card 2: الأب -->
+<article class="bg-surface-container-low border border-surface-variant rounded-2xl p-4 flex flex-col justify-between gap-4">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container border border-surface-variant flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">face_6</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">خالد المنصور</h2>
+<span class="px-2 py-0.5 rounded-lg bg-secondary/15 text-secondary font-label-sm text-label-sm">أب</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">شريك الرعاية • آخر نشاط منذ ساعة</p>
+</div>
+</div>
+<button aria-label="تعديل" class="w-9 h-9 rounded-lg bg-surface-container border border-surface-variant flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary/50 transition-colors" type="button">
+<span class="material-symbols-outlined text-base">edit</span>
+</button>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-3 border-t border-surface-variant">
+<div class="bg-surface-container border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">الصلاحية</span>
+<span class="font-label-md text-label-md text-on-surface">رعاية وميزانية</span>
+</div>
+<div class="bg-surface-container border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">المزامنة</span>
+<span class="font-label-md text-label-md text-tertiary">تلقائية</span>
+</div>
+</div>
+</article>
+<!-- Member Card 3: طفل -->
+<article class="bg-surface-container-low border border-surface-variant rounded-2xl p-4 flex flex-col justify-between gap-4">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container border border-surface-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">child_care</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">تيم خالد</h2>
+<span class="px-2 py-0.5 rounded-lg bg-primary-container/20 text-primary font-label-sm text-label-sm">طفل</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">العمر: 7 أشهر • فصيلة الدم O+</p>
+</div>
+</div>
+<button aria-label="تعديل" class="w-9 h-9 rounded-lg bg-surface-container border border-surface-variant flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary/50 transition-colors" type="button">
+<span class="material-symbols-outlined text-base">edit</span>
+</button>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-3 border-t border-surface-variant">
+<div class="bg-surface-container border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">الوزن الحالي</span>
+<span class="font-label-md text-label-md text-on-surface">8.2 كجم</span>
+</div>
+<div class="bg-surface-container border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">التطعيم القادم</span>
+<span class="font-label-md text-label-md text-primary">بعد 12 يوم</span>
+</div>
+</div>
+</article>
+<!-- Member Card 4: توأم -->
+<article class="bg-surface-container-low border border-surface-variant rounded-2xl p-4 flex flex-col justify-between gap-4">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container border border-surface-variant flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">stroller</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">لينا وليان</h2>
+<span class="px-2 py-0.5 rounded-lg bg-secondary/15 text-secondary font-label-sm text-label-sm">توأم</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">العمر: سنتان و3 أشهر • روضة</p>
+</div>
+</div>
+<button aria-label="تعديل" class="w-9 h-9 rounded-lg bg-surface-container border border-surface-variant flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary/50 transition-colors" type="button">
+<span class="material-symbols-outlined text-base">edit</span>
+</button>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-3 border-t border-surface-variant">
+<div class="bg-surface-container border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">الجدول</span>
+<span class="font-label-md text-label-md text-on-surface">نوم مشترك</span>
+</div>
+<div class="bg-surface-container border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">الحالة</span>
+<span class="font-label-md text-label-md text-tertiary">سجل مكتمل</span>
+</div>
+</div>
+</article>
+<!-- Member Card 5: البيت -->
+<article class="bg-surface-container-low border border-surface-variant rounded-2xl p-4 flex flex-col justify-between gap-4 md:col-span-2 lg:col-span-2">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container border border-surface-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home_work</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">منزل العائلة — الرياض</h2>
+<span class="px-2 py-0.5 rounded-lg bg-surface-container border border-surface-variant text-on-surface-variant font-label-sm text-label-sm">البيت</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">إدارة المستلزمات المنزلية، الميزانية الشهرية، ومهام المساعدة المنزلية</p>
+</div>
+</div>
+<button aria-label="إدارة البيت" class="h-9 px-3 rounded-lg bg-surface-container border border-surface-variant flex items-center gap-1.5 text-primary font-label-md text-label-md hover:border-primary/60 transition-colors" type="button">
+<span class="material-symbols-outlined text-base">settings</span>
+<span>إدارة</span>
+</button>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-3 border-t border-surface-variant">
+<div class="bg-surface-container border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">قائمة المشتريات</span>
+<span class="font-label-md text-label-md text-on-surface">6 عناصر نشطة</span>
+</div>
+<div class="bg-surface-container border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">الميزانية</span>
+<span class="font-label-md text-label-md text-tertiary">ضمن الحد</span>
+</div>
+<div class="bg-surface-container border border-surface-variant/60 rounded-xl p-2.5">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">التنبيهات</span>
+<span class="font-label-md text-label-md text-on-surface">فواتير ومواعيد</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- TAB 2: المظهر والإعدادات -->
+<section class="tab-panel hidden space-y-6" id="tab-appearance">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Theme Switcher Card -->
+<div class="bg-surface-container-low border border-surface-variant rounded-2xl p-5 space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">مظهر التطبيق</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">اختر السمة البصرية المريحة لعينيك أثناء الرعاية الليلية أو النهارية</p>
+</div>
+<span class="material-symbols-outlined text-primary">contrast</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<!-- Royal Navy Dark Theme (Active) -->
+<button class="theme-card text-right p-4 rounded-2xl bg-surface-container border-2 border-primary-container flex flex-col gap-3 transition-all duration-200" data-theme-choice="navy" type="button">
+<div class="flex items-center justify-between w-full">
+<div class="flex items-center gap-2">
+<span class="w-4 h-4 rounded-full bg-surface-container-lowest border border-primary-container"></span>
+<span class="w-4 h-4 rounded-full bg-primary-container"></span>
+</div>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">الكحلي الملكي المطور</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">داكن مريح للعين مع لمسات ذهبية</p>
+</div>
+</button>
+<!-- Light Pearl Theme -->
+<button class="theme-card text-right p-4 rounded-2xl bg-surface-container border border-surface-variant hover:border-on-surface-variant flex flex-col gap-3 transition-all duration-200" data-theme-choice="pearl" type="button">
+<div class="flex items-center justify-between w-full">
+<div class="flex items-center gap-2">
+<span class="w-4 h-4 rounded-full bg-on-surface border border-surface-variant"></span>
+<span class="w-4 h-4 rounded-full bg-primary-fixed"></span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">radio_button_unchecked</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">اللؤلؤي الفاتح</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">إضاءة نهارية ناعمة وعالية التباين</p>
+</div>
+</button>
+</div>
+</div>
+<!-- General & Notification Settings -->
+<div class="bg-surface-container-low border border-surface-variant rounded-2xl p-5 space-y-4">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">التنبيهات والخصوصية</h2>
+<div class="space-y-3">
+<label class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container border border-surface-variant cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">notifications_active</span>
+<div>
+<span class="block font-label-lg text-label-lg text-on-surface">تنبيهات الرضاعة والنوم</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">تذكير لطيف قبل الموعد بـ 10 دقائق</span>
+</div>
+</div>
+<input checked="" class="w-5 h-5 rounded bg-surface-container-low border-surface-variant text-primary-container focus:ring-primary-container" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container border border-surface-variant cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">calendar_month</span>
+<div>
+<span class="block font-label-lg text-label-lg text-on-surface">التقويم الهجري والميلادي</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">عرض التاريخين معاً في السجل الطبي</span>
+</div>
+</div>
+<input checked="" class="w-5 h-5 rounded bg-surface-container-low border-surface-variant text-primary-container focus:ring-primary-container" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container border border-surface-variant cursor-pointer hover:border-outline-variant transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary">fingerprint</span>
+<div>
+<span class="block font-label-lg text-label-lg text-on-surface">قفل التطبيق بالبصمة</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">حماية السجلات الطبية والمالية للعائلة</span>
+</div>
+</div>
+<input class="w-5 h-5 rounded bg-surface-container-low border-surface-variant text-primary-container focus:ring-primary-container" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- TAB 3: تصدير الملفات والمزامنة -->
+<section class="tab-panel hidden space-y-6" id="tab-export">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Export Files Card (PDF & Excel) -->
+<div class="bg-surface-container-low border border-surface-variant rounded-2xl p-5 space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">تصدير الملفات والتقارير</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">استخراج نسخة رسمية لمشاركتها مع الطبيب أو حفظها</p>
+</div>
+<span class="material-symbols-outlined text-primary">download</span>
+</div>
+<div class="space-y-3">
+<!-- PDF Export -->
+<div class="p-4 rounded-xl bg-surface-container border border-surface-variant flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-error-container/30 text-error flex items-center justify-center border border-error/20">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">تقرير شامل بصيغة PDF</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">السجل الطبي، التطعيمات، ومؤشرات النمو</p>
+</div>
+</div>
+<button class="h-10 px-4 rounded-xl bg-primary-container text-on-primary-fixed font-label-md text-label-md hover:bg-primary active:scale-95 transition-all" onclick="triggerExportToast('PDF')" type="button">
+                تصدير PDF
+              </button>
+</div>
+<!-- Excel Export -->
+<div class="p-4 rounded-xl bg-surface-container border border-surface-variant flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-tertiary/15 text-tertiary flex items-center justify-center border border-tertiary/20">
+<span class="material-symbols-outlined">table_view</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">جداول البيانات بصيغة Excel</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">سجلات الرضاعة، النوم، وميزانية العائلة</p>
+</div>
+</div>
+<button class="h-10 px-4 rounded-xl bg-surface-container-low border border-primary-container/50 text-primary font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-fixed active:scale-95 transition-all" onclick="triggerExportToast('Excel')" type="button">
+                تصدير Excel
+              </button>
+</div>
+</div>
+</div>
+<!-- Cloud Sync Card -->
+<div class="bg-surface-container-low border border-surface-variant rounded-2xl p-5 flex flex-col justify-between gap-5">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">المزامنة السحابية الآمنة</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">مزامنة فورية مشفرة بين أجهزة الأب والأم</p>
+</div>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+</div>
+<div class="p-4 rounded-xl bg-surface-container border border-surface-variant space-y-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">حالة النسخ الاحتياطي</span>
+<span class="font-label-md text-label-md text-tertiary">محدّث بالكامل</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">آخر مزامنة</span>
+<span class="font-label-md text-label-md text-on-surface" id="lastSyncText">اليوم، الساعة 10:42 م</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">المساحة المستخدمة</span>
+<span class="font-label-md text-label-md text-on-surface">142 ميجابايت من 5 جيجابايت</span>
+</div>
+</div>
+</div>
+<button class="w-full h-12 rounded-xl bg-primary-container text-on-primary-fixed font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-primary active:scale-95 transition-all duration-200" id="syncNowBtn" type="button">
+<span class="material-symbols-outlined">sync</span>
+<span>مزامنة الآن</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Add New Person Modal -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-surface-container-lowest/80 backdrop-blur-sm p-4" id="addMemberModal">
+<div class="w-full max-w-md bg-surface-container border border-surface-variant rounded-2xl p-5 space-y-5 shadow-2xl">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">إضافة شخص جديد للعائلة</h3>
+<button class="w-9 h-9 rounded-xl bg-surface-container-low border border-surface-variant flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="closeAddMemberBtn" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="space-y-3">
+<label class="block font-label-md text-label-md text-on-surface-variant">اختر الصفة</label>
+<div class="grid grid-cols-3 sm:grid-cols-5 gap-2">
+<button class="role-option h-10 rounded-xl bg-primary-container text-on-primary-fixed font-label-md text-label-md" type="button">أب</button>
+<button class="role-option h-10 rounded-xl bg-surface-container-low border border-surface-variant text-on-surface-variant font-label-md text-label-md" type="button">أم</button>
+<button class="role-option h-10 rounded-xl bg-surface-container-low border border-surface-variant text-on-surface-variant font-label-md text-label-md" type="button">طفل</button>
+<button class="role-option h-10 rounded-xl bg-surface-container-low border border-surface-variant text-on-surface-variant font-label-md text-label-md" type="button">توأم</button>
+<button class="role-option h-10 rounded-xl bg-surface-container-low border border-surface-variant text-on-surface-variant font-label-md text-label-md" type="button">البيت</button>
+</div>
+</div>
+<div class="space-y-3">
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5">الاسم الكامل</label>
+<input class="w-full h-12 px-3.5 rounded-xl bg-surface-container-low border border-surface-variant text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-container focus:ring-0 font-body-md text-body-md" placeholder="مثال: عمر خالد" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5">تاريخ الميلاد أو الملاحظة</label>
+<input class="w-full h-12 px-3.5 rounded-xl bg-surface-container-low border border-surface-variant text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary-container focus:ring-0 font-body-md text-body-md" placeholder="مثال: 15 مارس 2024" type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<button class="flex-1 h-12 rounded-xl bg-primary-container text-on-primary-fixed font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all" id="saveNewMemberBtn" type="button">حفظ وإضافة</button>
+<button class="h-12 px-4 rounded-xl bg-surface-container-low border border-surface-variant text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface" id="cancelAddMemberBtn" type="button">إلغاء</button>
+</div>
+</div>
+</div>
+<!-- Toast Feedback -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-xl bg-surface-container-high border border-primary-container text-on-surface font-label-lg text-label-lg shadow-lg items-center gap-2" id="toast">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span id="toastMsg">تمت العملية بنجاح</span>
+</div>
+<script>
+    // Tab switching
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-tab');
+        tabBtns.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary-fixed');
+          b.classList.add('text-on-surface-variant', 'hover:bg-surface-container-high', 'hover:text-on-surface');
+        });
+        btn.classList.add('bg-primary-container', 'text-on-primary-fixed');
+        btn.classList.remove('text-on-surface-variant', 'hover:bg-surface-container-high', 'hover:text-on-surface');
+
+        tabPanels.forEach(panel => {
+          panel.classList.toggle('hidden', panel.id !== `tab-${target}`);
+        });
+      });
+    });
+
+    // Modal logic
+    const modal = document.getElementById('addMemberModal');
+    const openBtn = document.getElementById('openAddMemberBtn');
+    const closeBtn = document.getElementById('closeAddMemberBtn');
+    const cancelBtn = document.getElementById('cancelAddMemberBtn');
+    const saveBtn = document.getElementById('saveNewMemberBtn');
+
+    function toggleModal(show) {
+      modal.classList.toggle('hidden', !show);
+      modal.classList.toggle('flex', show);
+    }
+
+    openBtn.addEventListener('click', () => toggleModal(true));
+    closeBtn.addEventListener('click', () => toggleModal(false));
+    cancelBtn.addEventListener('click', () => toggleModal(false));
+    saveBtn.addEventListener('click', () => {
+      toggleModal(false);
+      showToast('تمت إضافة الفرد الجديد إلى ملف العائلة');
+    });
+
+    // Role selector inside modal
+    document.querySelectorAll('.role-option').forEach(opt => {
+      opt.addEventListener('click', () => {
+        document.querySelectorAll('.role-option').forEach(o => {
+          o.classList.remove('bg-primary-container', 'text-on-primary-fixed');
+          o.classList.add('bg-surface-container-low', 'border', 'border-surface-variant', 'text-on-surface-variant');
+        });
+        opt.classList.add('bg-primary-container', 'text-on-primary-fixed');
+        opt.classList.remove('bg-surface-container-low', 'border', 'border-surface-variant', 'text-on-surface-variant');
+      });
+    });
+
+    // Theme choice feedback
+    document.querySelectorAll('.theme-card').forEach(card => {
+      card.addEventListener('click', () => {
+        document.querySelectorAll('.theme-card').forEach(c => {
+          c.classList.remove('border-2', 'border-primary-container');
+          c.classList.add('border', 'border-surface-variant');
+          const icon = c.querySelector('.material-symbols-outlined');
+          if (icon) {
+            icon.textContent = 'radio_button_unchecked';
+            icon.classList.remove('text-primary');
+            icon.classList.add('text-on-surface-variant');
+          }
+        });
+        card.classList.add('border-2', 'border-primary-container');
+        card.classList.remove('border', 'border-surface-variant');
+        const activeIcon = card.querySelector('.material-symbols-outlined');
+        if (activeIcon) {
+          activeIcon.textContent = 'check_circle';
+          activeIcon.classList.add('text-primary');
+          activeIcon.classList.remove('text-on-surface-variant');
+        }
+        const choice = card.getAttribute('data-theme-choice') === 'navy' ? 'الكحلي الملكي المطور' : 'اللؤلؤي الفاتح';
+        showToast(`تم تحديد ثيم: ${choice}`);
+      });
+    });
+
+    // Sync & Export feedback
+    document.getElementById('syncNowBtn').addEventListener('click', () => {
+      document.getElementById('lastSyncText').textContent = 'الآن';
+      showToast('تمت المزامنة السحابية بنجاح');
+    });
+
+    function triggerExportToast(type) {
+      showToast(`جاري تجهيز وتنزيل ملف ${type}...`);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+  </script>
+</body></html>

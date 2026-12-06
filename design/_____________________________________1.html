@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>رفيق الطفل - تسجيل الدخول والمزامنة السحابية</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#5a4300",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-error": "#690005",
+            "on-surface": "#dfe2ef",
+            "error-container": "#93000a",
+            "on-tertiary": "#003824",
+            "surface-container-lowest": "#0a0e17",
+            "secondary-fixed-dim": "#7bd0ff",
+            "on-primary-fixed": "#251a00",
+            "secondary-fixed": "#c4e7ff",
+            "surface-variant": "#31353f",
+            "on-surface-variant": "#d3c5ac",
+            "on-secondary": "#00354a",
+            "background": "#0f131c",
+            "secondary-container": "#00a6e0",
+            "tertiary-container": "#40d399",
+            "tertiary-fixed-dim": "#4edea3",
+            "primary-container": "#eab308",
+            "inverse-surface": "#dfe2ef",
+            "on-tertiary-fixed": "#002113",
+            "outline": "#9b8f79",
+            "surface-container-low": "#181b25",
+            "primary-fixed-dim": "#f7be1d",
+            "inverse-on-surface": "#2c303a",
+            "on-error-container": "#ffdad6",
+            "surface-bright": "#353943",
+            "surface-container-high": "#262a34",
+            "tertiary": "#62f0b3",
+            "tertiary-fixed": "#6ffbbe",
+            "on-secondary-container": "#00374d",
+            "surface": "#0f131c",
+            "primary": "#ffd165",
+            "surface-dim": "#0f131c",
+            "on-secondary-fixed": "#001e2c",
+            "surface-container": "#1c1f29",
+            "surface-container-highest": "#31353f",
+            "on-tertiary-fixed-variant": "#005236",
+            "outline-variant": "#4f4633",
+            "secondary": "#7bd0ff",
+            "primary-fixed": "#ffdf9a",
+            "error": "#ffb4ab",
+            "on-primary": "#3f2e00",
+            "on-background": "#dfe2ef",
+            "inverse-primary": "#785a00",
+            "on-tertiary-container": "#00563a",
+            "on-primary-container": "#604700",
+            "surface-tint": "#f7be1d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "gutter": "0.75rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-md": ["IBM Plex Sans Arabic"],
+            "label-lg": ["IBM Plex Sans Arabic"],
+            "title-md": ["IBM Plex Sans Arabic"],
+            "body-lg": ["IBM Plex Sans Arabic"],
+            "headline-sm": ["Cairo"],
+            "headline-md": ["Cairo"],
+            "label-sm": ["IBM Plex Sans Arabic"],
+            "headline-lg": ["Cairo"],
+            "body-sm": ["IBM Plex Sans Arabic"],
+            "body-md": ["IBM Plex Sans Arabic"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col justify-between relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-fixed">
+<!-- Ambient Nocturnal Background Glows -->
+<div class="pointer-events-none fixed inset-0 overflow-hidden z-0">
+<div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-primary-container/10 blur-3xl"></div>
+<div class="absolute top-1/2 -left-24 w-72 h-72 rounded-full bg-secondary-container/10 blur-3xl"></div>
+</div>
+<!-- Main Content Container -->
+<main class="relative z-10 w-full max-w-md mx-auto px-margin py-space-xl flex-1 flex flex-col justify-center gap-space-lg">
+<!-- Brand & Splash Header -->
+<section class="flex flex-col items-center text-center gap-space-md">
+<!-- App Emblem -->
+<div class="relative flex items-center justify-center w-20 h-20 rounded-xl bg-surface-container-low border border-outline-variant/50 shadow-lg">
+<div class="absolute inset-0 rounded-xl bg-primary-container/10 blur-md"></div>
+<span class="material-symbols-outlined text-primary relative z-10" style="font-size: 40px; font-variation-settings: 'FILL' 1;">child_care</span>
+</div>
+<!-- Brand Title & Overview -->
+<div class="space-y-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">رفيق الطفل</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mx-auto">
+          رفيقك الهادئ لإدارة شؤون طفلك وعائلتك؛ من تتبع النمو والتغذية إلى السجل الطبي والذكريات، في مكان واحد آمن.
+        </p>
+</div>
+<!-- Feature Highlights Pills -->
+<div class="flex flex-wrap items-center justify-center gap-space-sm pt-space-xs">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container border border-outline-variant/40 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary" style="font-size: 14px;">bedtime</span>
+          متابعة النوم والرضاعة
+        </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container border border-outline-variant/40 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary" style="font-size: 14px;">medical_services</span>
+          السجل الطبي
+        </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container border border-outline-variant/40 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 14px;">photo_library</span>
+          ألبوم العائلة
+        </span>
+</div>
+</section>
+<!-- Login & Authentication Card -->
+<section class="bg-surface-container-low border border-outline-variant/50 rounded-xl p-space-lg shadow-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">تسجيل الدخول</h2>
+<span class="font-label-sm text-label-sm text-primary bg-primary-container/15 px-2.5 py-0.5 rounded-full">حساب العائلة</span>
+</div>
+<!-- Social Auth Buttons -->
+<div class="flex flex-col gap-gutter">
+<!-- Apple Sign In -->
+<button class="w-full h-12 rounded-xl bg-surface-container-high hover:bg-surface-container-highest border border-outline-variant/50 flex items-center justify-center gap-3 font-label-lg text-label-lg text-on-surface transition-all duration-200 active:scale-95" type="button">
+<svg aria-hidden="true" class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"></path>
+</svg>
+<span>المتابعة باستخدام Apple</span>
+</button>
+<!-- Google Sign In -->
+<button class="w-full h-12 rounded-xl bg-surface-container-high hover:bg-surface-container-highest border border-outline-variant/50 flex items-center justify-center gap-3 font-label-lg text-label-lg text-on-surface transition-all duration-200 active:scale-95" type="button">
+<svg aria-hidden="true" class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M12 5c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 1.09 14.97 0 12 0 7.31 0 3.25 2.69 1.28 6.61l3.66 2.84C5.8 6.86 8.65 5 12 5z" fill="#EA4335"></path>
+<path d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.51-1.14 2.79-2.4 3.65l3.73 2.9c2.18-2.01 3.69-4.97 3.69-8.79z" fill="#4285F4"></path>
+<path d="M4.94 14.55c-.22-.66-.35-1.36-.35-2.05s.13-1.39.35-2.05L1.28 7.61C.47 9.23 0 11.06 0 13s.47 3.77 1.28 5.39l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.73-2.9c-1.08.72-2.45 1.16-4.2 1.16-3.35 0-6.2-1.86-7.06-4.45l-3.66 2.84C3.25 21.31 7.31 24 12 24z" fill="#34A853"></path>
+</svg>
+<span>المتابعة باستخدام Google</span>
+</button>
+</div>
+<!-- Divider -->
+<div class="relative flex items-center py-1">
+<div class="flex-grow border-t border-outline-variant/40"></div>
+<span class="flex-shrink mx-3 font-label-sm text-label-sm text-on-surface-variant">أو عبر البريد الإلكتروني</span>
+<div class="flex-grow border-t border-outline-variant/40"></div>
+</div>
+<!-- Email Form -->
+<form class="flex flex-col gap-gutter" onsubmit="event.preventDefault();">
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant" style="font-size: 20px;">mail</span>
+<input aria-label="البريد الإلكتروني" class="w-full h-12 pr-11 pl-4 rounded-xl bg-surface-container-lowest border border-outline-variant/50 text-on-surface placeholder:text-on-surface-variant/60 font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" placeholder="البريد الإلكتروني" required="" type="email"/>
+</div>
+<button class="w-full h-12 rounded-xl bg-primary-container hover:bg-primary-fixed-dim text-on-primary-fixed font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all duration-200 active:scale-95 shadow-md" type="submit">
+<span>متابعة بالبريد الإلكتروني</span>
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_back</span>
+</button>
+</form>
+</section>
+<!-- Secure Cloud Sync Option Card -->
+<section class="bg-surface-container border border-outline-variant/50 rounded-xl p-space-md flex items-center justify-between gap-space-md">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-tertiary/15 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 22px; font-variation-settings: 'FILL' 1;">cloud_done</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-2">
+<h3 class="font-title-md text-title-md text-on-surface">المزامنة السحابية الآمنة</h3>
+<span class="font-label-sm text-label-sm text-tertiary bg-tertiary/15 px-2 py-0.5 rounded-full" id="sync-badge">مفعّلة</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            حفظ مشفر لسجلات الطفل ومشاركتها بأمان بين أجهزة الوالدين.
+          </p>
+</div>
+</div>
+<!-- Custom Accessible Toggle Switch -->
+<button aria-checked="true" aria-label="تفعيل المزامنة السحابية الآمنة" class="relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-primary-container transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background" id="cloud-sync-toggle" role="switch" type="button">
+<span class="pointer-events-none inline-block h-6 w-6 transform rounded-full bg-on-primary-fixed shadow ring-0 transition duration-200 ease-in-out -translate-x-5" id="cloud-sync-knob"></span>
+</button>
+</section>
+</main>
+<!-- Privacy Footer -->
+<footer class="relative z-10 w-full max-w-md mx-auto px-margin pb-space-lg text-center">
+<p class="inline-flex items-center justify-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant/80">
+<span class="material-symbols-outlined text-primary" style="font-size: 16px;">lock</span>
+<span>بيانات عائلتك محمية بتشفير متقدم وفق أعلى معايير الخصوصية</span>
+</p>
+</footer>
+<script>
+    const syncToggle = document.getElementById('cloud-sync-toggle');
+    const syncKnob = document.getElementById('cloud-sync-knob');
+    const syncBadge = document.getElementById('sync-badge');
+
+    syncToggle.addEventListener('click', () => {
+      const isChecked = syncToggle.getAttribute('aria-checked') === 'true';
+      const nextState = !isChecked;
+      syncToggle.setAttribute('aria-checked', String(nextState));
+
+      if (nextState) {
+        syncToggle.classList.remove('bg-surface-container-highest');
+        syncToggle.classList.add('bg-primary-container');
+        syncKnob.classList.remove('translate-x-0');
+        syncKnob.classList.add('-translate-x-5');
+        syncBadge.textContent = 'مفعّلة';
+        syncBadge.classList.remove('text-on-surface-variant', 'bg-surface-container-high');
+        syncBadge.classList.add('text-tertiary', 'bg-tertiary/15');
+      } else {
+        syncToggle.classList.remove('bg-primary-container');
+        syncToggle.classList.add('bg-surface-container-highest');
+        syncKnob.classList.remove('-translate-x-5');
+        syncKnob.classList.add('translate-x-0');
+        syncBadge.textContent = 'غير مفعّلة';
+        syncBadge.classList.remove('text-tertiary', 'bg-tertiary/15');
+        syncBadge.classList.add('text-on-surface-variant', 'bg-surface-container-high');
+      }
+    });
+  </script>
+</body></html>

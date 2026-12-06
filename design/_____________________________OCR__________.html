@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مسح التحاليل والتقارير الطبية - رفيق الطفل</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#5a4300",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-error": "#690005",
+            "on-surface": "#dfe2ef",
+            "error-container": "#93000a",
+            "on-tertiary": "#003824",
+            "surface-container-lowest": "#0a0e17",
+            "secondary-fixed-dim": "#7bd0ff",
+            "on-primary-fixed": "#251a00",
+            "secondary-fixed": "#c4e7ff",
+            "surface-variant": "#31353f",
+            "on-surface-variant": "#d3c5ac",
+            "on-secondary": "#00354a",
+            "background": "#0f131c",
+            "secondary-container": "#00a6e0",
+            "tertiary-container": "#40d399",
+            "tertiary-fixed-dim": "#4edea3",
+            "primary-container": "#eab308",
+            "inverse-surface": "#dfe2ef",
+            "on-tertiary-fixed": "#002113",
+            "outline": "#9b8f79",
+            "surface-container-low": "#181b25",
+            "primary-fixed-dim": "#f7be1d",
+            "inverse-on-surface": "#2c303a",
+            "on-error-container": "#ffdad6",
+            "surface-bright": "#353943",
+            "surface-container-high": "#262a34",
+            "tertiary": "#62f0b3",
+            "tertiary-fixed": "#6ffbbe",
+            "on-secondary-container": "#00374d",
+            "surface": "#0f131c",
+            "primary": "#ffd165",
+            "surface-dim": "#0f131c",
+            "on-secondary-fixed": "#001e2c",
+            "surface-container": "#1c1f29",
+            "surface-container-highest": "#31353f",
+            "on-tertiary-fixed-variant": "#005236",
+            "outline-variant": "#4f4633",
+            "secondary": "#7bd0ff",
+            "primary-fixed": "#ffdf9a",
+            "error": "#ffb4ab",
+            "on-primary": "#3f2e00",
+            "on-background": "#dfe2ef",
+            "inverse-primary": "#785a00",
+            "on-tertiary-container": "#00563a",
+            "on-primary-container": "#604700",
+            "surface-tint": "#f7be1d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "gutter": "0.75rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-md": ["IBM Plex Sans Arabic"],
+            "label-lg": ["IBM Plex Sans Arabic"],
+            "title-md": ["IBM Plex Sans Arabic"],
+            "body-lg": ["IBM Plex Sans Arabic"],
+            "headline-sm": ["Cairo"],
+            "headline-md": ["Cairo"],
+            "label-sm": ["IBM Plex Sans Arabic"],
+            "headline-lg": ["Cairo"],
+            "body-sm": ["IBM Plex Sans Arabic"],
+            "body-md": ["IBM Plex Sans Arabic"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen antialiased selection:bg-primary-container selection:text-on-primary-fixed">
+<!-- Task-Focused Top Header (No BottomNavBar per Semantic Shell Mandate) -->
+<header class="sticky top-0 z-40 bg-surface-container-low/95 backdrop-blur-md px-5 py-3.5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button aria-label="إغلاق" class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 border border-outline-variant/20" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface">مسح المستندات الطبية</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">استخراج تلقائي للبيانات بتقنية OCR</p>
+</div>
+</div>
+<button aria-label="مساعدة" class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary hover:bg-surface-container-high active:scale-95 transition-all duration-200 border border-outline-variant/20" type="button">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</button>
+</header>
+<main class="max-w-2xl mx-auto px-5 pt-4 pb-28 space-y-6">
+<!-- Top Segmented Tabs: تحليل طبي | تقرير طبي -->
+<section aria-label="نوع المستند">
+<div class="bg-surface-container-low p-1.5 rounded-2xl border border-outline-variant/20 grid grid-cols-2 gap-1.5">
+<button class="py-2.5 px-4 rounded-xl font-label-lg text-label-lg bg-primary-container text-on-primary-fixed shadow-sm transition-all duration-200 flex items-center justify-center gap-2" id="tab-lab" onclick="switchDocType('lab')" type="button">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">biotech</span>
+<span>تحليل طبي</span>
+</button>
+<button class="py-2.5 px-4 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all duration-200 flex items-center justify-center gap-2" id="tab-report" onclick="switchDocType('report')" type="button">
+<span class="material-symbols-outlined text-[18px]">clinical_notes</span>
+<span>تقرير طبي</span>
+</button>
+</div>
+</section>
+<!-- Beneficiary Selector (آدم، ليلى، الأب، الأم) -->
+<section aria-label="اختيار المستفيد" class="space-y-2.5">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface">اختيار المستفيد</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ملف العائلة</span>
+</div>
+<div class="grid grid-cols-4 gap-2.5">
+<button class="beneficiary-btn active-beneficiary flex flex-col items-center gap-1.5 p-3 rounded-2xl bg-surface-container border border-primary-container text-on-surface transition-all duration-200 active:scale-95" onclick="selectBeneficiary(this, 'آدم')" type="button">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">child_care</span>
+</div>
+<span class="font-label-md text-label-md">آدم</span>
+</button>
+<button class="beneficiary-btn flex flex-col items-center gap-1.5 p-3 rounded-2xl bg-surface-container-low border border-outline-variant/20 text-on-surface-variant hover:bg-surface-container transition-all duration-200 active:scale-95" onclick="selectBeneficiary(this, 'ليلى')" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">face_3</span>
+</div>
+<span class="font-label-md text-label-md">ليلى</span>
+</button>
+<button class="beneficiary-btn flex flex-col items-center gap-1.5 p-3 rounded-2xl bg-surface-container-low border border-outline-variant/20 text-on-surface-variant hover:bg-surface-container transition-all duration-200 active:scale-95" onclick="selectBeneficiary(this, 'الأب')" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</div>
+<span class="font-label-md text-label-md">الأب</span>
+</button>
+<button class="beneficiary-btn flex flex-col items-center gap-1.5 p-3 rounded-2xl bg-surface-container-low border border-outline-variant/20 text-on-surface-variant hover:bg-surface-container transition-all duration-200 active:scale-95" onclick="selectBeneficiary(this, 'الأم')" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">woman</span>
+</div>
+<span class="font-label-md text-label-md">الأم</span>
+</button>
+</div>
+</section>
+<!-- Upload / Camera Scan Area with Thumbnail Preview & OCR Badge -->
+<section aria-label="مسح أو رفع المستند" class="bg-surface-container rounded-2xl p-4 border border-outline-variant/20 space-y-4">
+<div class="flex items-center justify-between gap-2 flex-wrap">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-container/15 text-tertiary border border-tertiary/20">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-sm text-label-sm">تم استخراج البيانات تلقائياً بـ OCR</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">دقة التعرف: 98%</span>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+<!-- Thumbnail Preview -->
+<div class="relative w-full sm:w-32 h-36 sm:h-32 rounded-xl overflow-hidden bg-surface-container-lowest border border-outline-variant/30 shrink-0 group">
+<img class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-300" data-alt="A close-up overhead photograph of a clean, printed pediatric blood test laboratory report resting on a dark midnight slate desk. The paper features structured medical tables, crisp dark typography, and subtle clinical stamps, illuminated by soft, diffused warm ambient lighting. The aesthetic is minimalist, calm, and nocturnal-friendly, harmonizing with a dark slate and champagne gold user interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOZsaHqiD94ruoj01scX_iZHR4kpjTYXKI_vL1OEVvGEH0YS15yxsqLCpSCU2aZdjYIhRkU2CNempR-5o4hTZF9NwmfF_NuIDobq7QZ-jj8cQmd1jNrZYQoxfATyxX0zvvmKLCtl-OlVch8dQuxABwo6YA1xbeEPspiucRFJR64tFFEYLrXA6zZegEx4FSzGOAYH_vt2OxWSiT02zrcMKPRSuK8rAq5nP7wGMiIOc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent flex items-end justify-between p-2">
+<span class="font-label-sm text-label-sm text-on-surface bg-surface-container/80 backdrop-blur-sm px-2 py-0.5 rounded-md">CBC_Lab.jpg</span>
+<button aria-label="معاينة كاملة" class="w-7 h-7 rounded-lg bg-surface-container/90 text-primary flex items-center justify-center hover:bg-surface-container-high" type="button">
+<span class="material-symbols-outlined text-[16px]">zoom_in</span>
+</button>
+</div>
+</div>
+<!-- Camera / Upload Actions -->
+<div class="flex-1 flex flex-col justify-center gap-2.5">
+<p class="font-body-sm text-body-sm text-on-surface-variant">يمكنك إعادة التقاط الصورة بالكاميرا أو رفع ملف PDF/صورة آخر لتحديث البيانات.</p>
+<div class="grid grid-cols-2 gap-2.5">
+<button class="min-h-[44px] px-3 py-2 rounded-xl bg-surface-container-high text-on-surface border border-outline-variant/30 hover:border-primary-container/60 font-label-md text-label-md flex items-center justify-center gap-2 active:scale-95 transition-all duration-200" onclick="simulateRescan()" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">photo_camera</span>
+<span>مسح بالكاميرا</span>
+</button>
+<label class="cursor-pointer min-h-[44px] px-3 py-2 rounded-xl bg-surface-container-low text-on-surface-variant border border-outline-variant/20 hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md flex items-center justify-center gap-2 active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined text-[18px]">upload_file</span>
+<span>رفع ملف</span>
+<input accept="image/*,.pdf" class="hidden" type="file"/>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Structured Extracted Data Fields -->
+<section aria-label="البيانات المستخرجة" class="bg-surface-container rounded-2xl p-5 border border-outline-variant/20 space-y-4">
+<div class="flex items-center justify-between pb-2 border-b border-outline-variant/15">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">البيانات المستخرجة</h2>
+<span class="font-label-sm text-label-sm text-primary">قابلة للتعديل</span>
+</div>
+<div class="space-y-4">
+<!-- Field 1: اسم التحليل / عنوان الزيارة -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="input-title" id="label-title">اسم التحليل</label>
+<div class="relative">
+<input class="w-full min-h-[48px] bg-surface-container-low border border-outline-variant/30 rounded-xl px-4 py-2.5 text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="input-title" type="text" value="تحليل صورة الدم الكاملة (CBC)"/>
+</div>
+</div>
+<!-- Field 2 & 3: التاريخ & الطبيب -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="input-date">التاريخ</label>
+<input class="w-full min-h-[48px] bg-surface-container-low border border-outline-variant/30 rounded-xl px-4 py-2.5 text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="input-date" type="date" value="2025-05-12"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="input-doctor">الطبيب</label>
+<input class="w-full min-h-[48px] bg-surface-container-low border border-outline-variant/30 rounded-xl px-4 py-2.5 text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="input-doctor" type="text" value="د. سارة المنصور - طب الأطفال"/>
+</div>
+</div>
+<!-- Field 4: النتيجة / التشخيص -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="input-result" id="label-result">النتيجة</label>
+<textarea class="w-full bg-surface-container-low border border-outline-variant/30 rounded-xl px-4 py-3 text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors resize-none" id="input-result" rows="2">نسبة الهيموجلوبين 12.4 جم/ديسيلتر، كريات الدم البيضاء والصفائح ضمن المعدل الطبيعي للعمر.</textarea>
+</div>
+<!-- Field 5: الوصفة الطبية -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="input-prescription">الوصفة الطبية</label>
+<textarea class="w-full bg-surface-container-low border border-outline-variant/30 rounded-xl px-4 py-3 text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors resize-none" id="input-prescription" rows="2">الاستمرار على فيتامين د3 (400 وحدة دولية) نقطتين يومياً بعد الرضاعة.</textarea>
+</div>
+<!-- Field 6: الحالة -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface-variant">الحالة</label>
+<div class="grid grid-cols-3 gap-2.5">
+<button class="status-btn py-2.5 px-3 rounded-xl font-label-md text-label-md bg-tertiary-container/15 text-tertiary border border-tertiary/40 flex items-center justify-center gap-1.5 transition-all" onclick="selectStatus(this, 'normal')" type="button">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>طبيعي</span>
+</button>
+<button class="status-btn py-2.5 px-3 rounded-xl font-label-md text-label-md bg-surface-container-low text-on-surface-variant border border-outline-variant/20 hover:bg-surface-container-high flex items-center justify-center gap-1.5 transition-all" onclick="selectStatus(this, 'followup')" type="button">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>يحتاج متابعة</span>
+</button>
+<button class="status-btn py-2.5 px-3 rounded-xl font-label-md text-label-md bg-surface-container-low text-on-surface-variant border border-outline-variant/20 hover:bg-surface-container-high flex items-center justify-center gap-1.5 transition-all" onclick="selectStatus(this, 'urgent')" type="button">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+<span>عاجل</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-40 bg-surface-container-low/95 backdrop-blur-md px-5 py-4 border-t border-outline-variant/15">
+<div class="max-w-2xl mx-auto">
+<button class="w-full min-h-[48px] bg-primary-container hover:bg-primary-fixed-dim text-on-primary-fixed font-label-lg text-label-lg rounded-xl shadow-lg flex items-center justify-center gap-2 active:scale-[0.98] transition-all duration-200" id="save-btn" onclick="saveRecord()" type="button">
+<span class="material-symbols-outlined text-[20px]">save</span>
+<span>حفظ في السجل الطبي</span>
+</button>
+</div>
+</div>
+<script>
+    function switchDocType(type) {
+      const tabLab = document.getElementById('tab-lab');
+      const tabReport = document.getElementById('tab-report');
+      const labelTitle = document.getElementById('label-title');
+      const inputTitle = document.getElementById('input-title');
+      const labelResult = document.getElementById('label-result');
+      const inputResult = document.getElementById('input-result');
+
+      if (type === 'lab') {
+        tabLab.className = 'py-2.5 px-4 rounded-xl font-label-lg text-label-lg bg-primary-container text-on-primary-fixed shadow-sm transition-all duration-200 flex items-center justify-center gap-2';
+        tabReport.className = 'py-2.5 px-4 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all duration-200 flex items-center justify-center gap-2';
+        labelTitle.textContent = 'اسم التحليل';
+        inputTitle.value = 'تحليل صورة الدم الكاملة (CBC)';
+        labelResult.textContent = 'النتيجة';
+        inputResult.value = 'نسبة الهيموجلوبين 12.4 جم/ديسيلتر، كريات الدم البيضاء والصفائح ضمن المعدل الطبيعي للعمر.';
+      } else {
+        tabReport.className = 'py-2.5 px-4 rounded-xl font-label-lg text-label-lg bg-primary-container text-on-primary-fixed shadow-sm transition-all duration-200 flex items-center justify-center gap-2';
+        tabLab.className = 'py-2.5 px-4 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all duration-200 flex items-center justify-center gap-2';
+        labelTitle.textContent = 'عنوان الزيارة';
+        inputTitle.value = 'فحص دوري لنمو الطفل وتقييم التغذية';
+        labelResult.textContent = 'التشخيص';
+        inputResult.value = 'النمو الحركي والوزن متوافقان مع المنحنى الطبيعي لعمر الطفل، لا توجد علامات التهاب.';
+      }
+    }
+
+    function selectBeneficiary(btn, name) {
+      document.querySelectorAll('.beneficiary-btn').forEach(el => {
+        el.className = 'beneficiary-btn flex flex-col items-center gap-1.5 p-3 rounded-2xl bg-surface-container-low border border-outline-variant/20 text-on-surface-variant hover:bg-surface-container transition-all duration-200 active:scale-95';
+        el.querySelector('div').className = 'w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center';
+      });
+      btn.className = 'beneficiary-btn active-beneficiary flex flex-col items-center gap-1.5 p-3 rounded-2xl bg-surface-container border border-primary-container text-on-surface transition-all duration-200 active:scale-95';
+      btn.querySelector('div').className = 'w-10 h-10 rounded-full bg-primary-container/20 text-primary flex items-center justify-center';
+    }
+
+    function selectStatus(btn, status) {
+      document.querySelectorAll('.status-btn').forEach(el => {
+        el.className = 'status-btn py-2.5 px-3 rounded-xl font-label-md text-label-md bg-surface-container-low text-on-surface-variant border border-outline-variant/20 hover:bg-surface-container-high flex items-center justify-center gap-1.5 transition-all';
+      });
+      if (status === 'normal') {
+        btn.className = 'status-btn py-2.5 px-3 rounded-xl font-label-md text-label-md bg-tertiary-container/15 text-tertiary border border-tertiary/40 flex items-center justify-center gap-1.5 transition-all';
+      } else if (status === 'followup') {
+        btn.className = 'status-btn py-2.5 px-3 rounded-xl font-label-md text-label-md bg-primary-container/15 text-primary border border-primary-container/40 flex items-center justify-center gap-1.5 transition-all';
+      } else {
+        btn.className = 'status-btn py-2.5 px-3 rounded-xl font-label-md text-label-md bg-error-container/25 text-error border border-error/40 flex items-center justify-center gap-1.5 transition-all';
+      }
+    }
+
+    function simulateRescan() {
+      const btn = event.currentTarget;
+      const originalHTML = btn.innerHTML;
+      btn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin text-primary">progress_activity</span><span>جاري المسح...</span>';
+      setTimeout(() => {
+        btn.innerHTML = originalHTML;
+      }, 900);
+    }
+
+    function saveRecord() {
+      const btn = document.getElementById('save-btn');
+      btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check_circle</span><span>تم الحفظ في السجل الطبي</span>';
+      btn.classList.replace('bg-primary-container', 'bg-tertiary-container');
+      btn.classList.replace('text-on-primary-fixed', 'text-on-tertiary');
+      setTimeout(() => {
+        btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">save</span><span>حفظ في السجل الطبي</span>';
+        btn.classList.replace('bg-tertiary-container', 'bg-primary-container');
+        btn.classList.replace('text-on-tertiary', 'text-on-primary-fixed');
+      }, 2000);
+    }
+  </script>
+</body></html>

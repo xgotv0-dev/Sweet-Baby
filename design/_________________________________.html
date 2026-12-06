@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>رفيق الطفل - الرعاية اليومية الشاملة</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#5a4300",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-error": "#690005",
+            "on-surface": "#dfe2ef",
+            "error-container": "#93000a",
+            "on-tertiary": "#003824",
+            "surface-container-lowest": "#0a0e17",
+            "secondary-fixed-dim": "#7bd0ff",
+            "on-primary-fixed": "#251a00",
+            "secondary-fixed": "#c4e7ff",
+            "surface-variant": "#31353f",
+            "on-surface-variant": "#d3c5ac",
+            "on-secondary": "#00354a",
+            "background": "#0f131c",
+            "secondary-container": "#00a6e0",
+            "tertiary-container": "#40d399",
+            "tertiary-fixed-dim": "#4edea3",
+            "primary-container": "#eab308",
+            "inverse-surface": "#dfe2ef",
+            "on-tertiary-fixed": "#002113",
+            "outline": "#9b8f79",
+            "surface-container-low": "#181b25",
+            "primary-fixed-dim": "#f7be1d",
+            "inverse-on-surface": "#2c303a",
+            "on-error-container": "#ffdad6",
+            "surface-bright": "#353943",
+            "surface-container-high": "#262a34",
+            "tertiary": "#62f0b3",
+            "tertiary-fixed": "#6ffbbe",
+            "on-secondary-container": "#00374d",
+            "surface": "#0f131c",
+            "primary": "#ffd165",
+            "surface-dim": "#0f131c",
+            "on-secondary-fixed": "#001e2c",
+            "surface-container": "#1c1f29",
+            "surface-container-highest": "#31353f",
+            "on-tertiary-fixed-variant": "#005236",
+            "outline-variant": "#4f4633",
+            "secondary": "#7bd0ff",
+            "primary-fixed": "#ffdf9a",
+            "error": "#ffb4ab",
+            "on-primary": "#3f2e00",
+            "on-background": "#dfe2ef",
+            "inverse-primary": "#785a00",
+            "on-tertiary-container": "#00563a",
+            "on-primary-container": "#604700",
+            "surface-tint": "#f7be1d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "gutter": "0.75rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-md": ["IBM Plex Sans Arabic"],
+            "label-lg": ["IBM Plex Sans Arabic"],
+            "title-md": ["IBM Plex Sans Arabic"],
+            "body-lg": ["IBM Plex Sans Arabic"],
+            "headline-sm": ["Cairo"],
+            "headline-md": ["Cairo"],
+            "label-sm": ["IBM Plex Sans Arabic"],
+            "headline-lg": ["Cairo"],
+            "body-sm": ["IBM Plex Sans Arabic"],
+            "body-md": ["IBM Plex Sans Arabic"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'IBM Plex Sans Arabic', 'Cairo', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      min-height: max(884px, 100dvh);
+    }
+    h1, h2, h3, .font-headline-sm, .font-headline-md, .font-headline-lg {
+      font-family: 'Cairo', sans-serif;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .pb-safe {
+      padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 bg-surface-container-low/95 backdrop-blur-md border-b border-surface-container-highest shadow-sm shadow-surface-container-lowest/80">
+<div class="flex justify-between items-center w-full px-4 py-3 max-w-5xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="child_care">child_care</span>
+</div>
+<div>
+<h1 class="text-headline-sm font-headline-sm font-bold text-primary tracking-tight">رفيق الطفل</h1>
+<p class="text-label-sm font-label-sm text-on-surface-variant">الرعاية اليومية الشاملة</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<!-- Quick Child Pill -->
+<button class="flex items-center gap-1.5 bg-surface-container-high hover:bg-surface-bright text-on-surface px-3 py-1.5 rounded-full border border-surface-container-highest transition-all active:scale-95" id="headerChildToggle" onclick="openAddModal()">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="text-label-md font-label-md" id="activeChildBadge">آدم وليلى</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]" data-icon="expand_more">expand_more</span>
+</button>
+<button aria-label="الإشعارات" class="w-10 h-10 rounded-xl bg-surface-container-high hover:bg-surface-bright border border-surface-container-highest text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-all active:scale-95 relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+</div>
+</div>
+<!-- 7 Interactive Tabs -->
+<nav class="w-full px-4 pb-3 pt-1">
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar max-w-5xl mx-auto" id="careTabs">
+<button class="tab-btn shrink-0 h-9 px-4 rounded-xl text-label-lg font-label-lg bg-primary-container text-on-primary-fixed font-bold transition-all active:scale-95" data-tab="summary">
+          الرئيسية الملخصة
+        </button>
+<button class="tab-btn shrink-0 h-9 px-4 rounded-xl text-label-md font-label-md bg-surface-container text-on-surface-variant border border-surface-container-highest hover:text-on-surface transition-all active:scale-95" data-tab="feeding">
+          الرضاعة
+        </button>
+<button class="tab-btn shrink-0 h-9 px-4 rounded-xl text-label-md font-label-md bg-surface-container text-on-surface-variant border border-surface-container-highest hover:text-on-surface transition-all active:scale-95" data-tab="sleep">
+          النوم
+        </button>
+<button class="tab-btn shrink-0 h-9 px-4 rounded-xl text-label-md font-label-md bg-surface-container text-on-surface-variant border border-surface-container-highest hover:text-on-surface transition-all active:scale-95" data-tab="diapers">
+          الحفاضات
+        </button>
+<button class="tab-btn shrink-0 h-9 px-4 rounded-xl text-label-md font-label-md bg-surface-container text-on-surface-variant border border-surface-container-highest hover:text-on-surface transition-all active:scale-95" data-tab="development">
+          التطور والأسنان
+        </button>
+<button class="tab-btn shrink-0 h-9 px-4 rounded-xl text-label-md font-label-md bg-surface-container text-on-surface-variant border border-surface-container-highest hover:text-on-surface transition-all active:scale-95" data-tab="growth">
+          مراحل النمو
+        </button>
+<button class="tab-btn shrink-0 h-9 px-4 rounded-xl text-label-md font-label-md bg-surface-container text-on-surface-variant border border-surface-container-highest hover:text-on-surface transition-all active:scale-95" data-tab="log">
+          سجل اليوم
+        </button>
+</div>
+</nav>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-5xl mx-auto px-4 pt-4 pb-28">
+<!-- Tab 1: الرئيسية الملخصة (Active) -->
+<section class="tab-panel space-y-4" id="tab-summary">
+<!-- Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+<!-- 1. مؤقت الرضاعة المباشر (Interactive Highlight Card) -->
+<div class="md:col-span-2 lg:col-span-2 bg-surface-container-low rounded-2xl border border-surface-container-highest border-r-[3px] border-r-primary-container p-4 flex flex-col justify-between gap-4">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="breastfeeding">breastfeeding</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">مؤقت الرضاعة المباشر</h2>
+<span class="px-2 py-0.5 rounded-full bg-primary-container/15 text-primary text-label-sm font-label-sm border border-primary-container/30">مباشر</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">آخر رضعة: منذ ساعتين و ١٥ دقيقة (آدم - ١٢٠ مل)</p>
+</div>
+</div>
+<button class="text-label-md font-label-md text-primary hover:underline" onclick="switchTab('feeding')">التفاصيل</button>
+</div>
+<div class="bg-surface-container rounded-xl border border-surface-container-highest p-3.5 flex flex-wrap items-center justify-between gap-3">
+<div class="flex items-center gap-4">
+<div class="text-headline-lg font-headline-lg text-primary tracking-wider tabular-nums" dir="ltr" id="feedingTimerDisplay">00:12:45</div>
+<div class="flex gap-1.5">
+<button class="side-chip h-8 px-3 rounded-lg text-label-md font-label-md bg-primary-container text-on-primary-fixed font-bold transition-all" onclick="selectSide(this)">يمين</button>
+<button class="side-chip h-8 px-3 rounded-lg text-label-md font-label-md bg-surface-container-high text-on-surface-variant border border-surface-container-highest transition-all" onclick="selectSide(this)">يسار</button>
+<button class="side-chip h-8 px-3 rounded-lg text-label-md font-label-md bg-surface-container-high text-on-surface-variant border border-surface-container-highest transition-all" onclick="selectSide(this)">صناعي</button>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="h-11 px-4 rounded-xl bg-primary-container hover:bg-primary-fixed-dim text-on-primary-fixed font-label-lg text-label-lg font-bold flex items-center gap-1.5 transition-all active:scale-95" id="timerToggleBtn" onclick="toggleFeedingTimer()">
+<span class="material-symbols-outlined text-[20px]" data-icon="pause" id="timerIcon">pause</span>
+<span id="timerBtnText">إيقاف مؤقت</span>
+</button>
+<button aria-label="إعادة ضبط" class="w-11 h-11 rounded-xl bg-surface-container-high border border-surface-container-highest text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-all active:scale-95" onclick="resetFeedingTimer()">
+<span class="material-symbols-outlined text-[20px]" data-icon="restart_alt">restart_alt</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 2. ملخص النوم -->
+<div class="bg-surface-container-low rounded-2xl border border-surface-container-highest p-4 flex flex-col justify-between gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="bedtime">bedtime</span>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">ملخص النوم</h2>
+</div>
+<span class="px-2.5 py-1 rounded-lg bg-tertiary-container/15 text-tertiary text-label-sm font-label-sm border border-tertiary-container/30">ليلى نائمة الآن</span>
+</div>
+<div class="grid grid-cols-2 gap-2.5 my-1">
+<div class="bg-surface-container rounded-xl p-3 border border-surface-container-highest">
+<p class="text-label-sm font-label-sm text-on-surface-variant">إجمالي اليوم</p>
+<p class="text-headline-md font-headline-md text-on-surface mt-0.5">١٣.٥ <span class="text-body-sm font-body-sm text-on-surface-variant">ساعة</span></p>
+</div>
+<div class="bg-surface-container rounded-xl p-3 border border-surface-container-highest">
+<p class="text-label-sm font-label-sm text-on-surface-variant">آخر قيلولة</p>
+<p class="text-headline-md font-headline-md text-primary mt-0.5">١:٤٠ <span class="text-body-sm font-body-sm text-on-surface-variant">ساعة</span></p>
+</div>
+</div>
+<button class="w-full h-10 rounded-xl bg-surface-container-high hover:bg-surface-bright border border-surface-container-highest text-primary text-label-md font-label-md flex items-center justify-center gap-1.5 transition-all active:scale-95" onclick="switchTab('sleep')">
+<span>سجل النوم الكامل</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="chevron_left">chevron_left</span>
+</button>
+</div>
+<!-- 3. الحفاضات -->
+<div class="bg-surface-container-low rounded-2xl border border-surface-container-highest p-4 flex flex-col justify-between gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="baby_changing_station">baby_changing_station</span>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">الحفاضات</h2>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">آخر تغيير: ٤٥ د</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container rounded-xl p-3 border border-surface-container-highest">
+<div class="text-center flex-1 border-l border-surface-container-highest">
+<p class="text-headline-md font-headline-md text-on-surface">٥</p>
+<p class="text-label-sm font-label-sm text-on-surface-variant">مبللة</p>
+</div>
+<div class="text-center flex-1 border-l border-surface-container-highest">
+<p class="text-headline-md font-headline-md text-primary">٢</p>
+<p class="text-label-sm font-label-sm text-on-surface-variant">متسخة</p>
+</div>
+<div class="text-center flex-1">
+<p class="text-headline-md font-headline-md text-tertiary">٧</p>
+<p class="text-label-sm font-label-sm text-on-surface-variant">الإجمالي</p>
+</div>
+</div>
+<button class="w-full h-10 rounded-xl bg-surface-container-high hover:bg-surface-bright border border-surface-container-highest text-on-surface text-label-md font-label-md flex items-center justify-center gap-1.5 transition-all active:scale-95" onclick="openAddModal('diaper')">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="add">add</span>
+<span>تسجيل تغيير سريع</span>
+</button>
+</div>
+<!-- 4. التطور والأسنان -->
+<div class="bg-surface-container-low rounded-2xl border border-surface-container-highest p-4 flex flex-col justify-between gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="dentistry">dentistry</span>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">التطور والأسنان</h2>
+</div>
+<span class="px-2 py-0.5 rounded-lg bg-primary-container/15 text-primary text-label-sm font-label-sm border border-primary-container/30">الشهر السادس</span>
+</div>
+<div class="space-y-2">
+<div class="bg-surface-container rounded-xl p-3 border border-surface-container-highest flex items-center justify-between">
+<div>
+<p class="text-label-md font-label-md text-on-surface">بزوغ القاطع السفلي الأيمن</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">آدم • تم التوثيق أمس</p>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="bg-surface-container rounded-xl p-3 border border-surface-container-highest flex items-center justify-between">
+<div>
+<p class="text-label-md font-label-md text-on-surface">الجلوس مع دعم خفيف</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">ليلى • مهارة حركية جديدة</p>
+</div>
+<span class="material-symbols-outlined text-tertiary" data-icon="stars">stars</span>
+</div>
+</div>
+</div>
+<!-- 5. مراحل النمو + زر التوليد التلقائي -->
+<div class="bg-surface-container-low rounded-2xl border border-surface-container-highest p-4 flex flex-col justify-between gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">مراحل النمو</h2>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">محدث اليوم</span>
+</div>
+<div class="grid grid-cols-2 gap-2.5">
+<div class="bg-surface-container rounded-xl p-3 border border-surface-container-highest">
+<p class="text-label-sm font-label-sm text-on-surface-variant">الوزن (آدم / ليلى)</p>
+<p class="text-label-lg font-label-lg text-on-surface mt-1">٧.٨ كجم / ٧.٢ كجم</p>
+</div>
+<div class="bg-surface-container rounded-xl p-3 border border-surface-container-highest">
+<p class="text-label-sm font-label-sm text-on-surface-variant">الطول المتوسط</p>
+<p class="text-label-lg font-label-lg text-on-surface mt-1">٦٧ سم</p>
+</div>
+</div>
+<button class="w-full h-11 rounded-xl bg-primary-container hover:bg-primary-fixed-dim text-on-primary-fixed font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 transition-all active:scale-95" id="autoGenerateGrowthBtn" onclick="triggerAutoGrowth()">
+<span class="material-symbols-outlined text-[20px]" data-icon="auto_fix_high">auto_fix_high</span>
+<span>توليد تلقائي لمراحل النمو</span>
+</button>
+<p class="hidden text-label-sm font-label-sm text-tertiary text-center" id="growthToast">تم تحديث منحنى النمو التلقائي للشهر السادس بنجاح!</p>
+</div>
+<!-- 6. آخر سجل اليوم -->
+<div class="md:col-span-2 lg:col-span-3 bg-surface-container-low rounded-2xl border border-surface-container-highest p-4">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-xl bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]" data-icon="history">history</span>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">آخر سجل اليوم</h2>
+</div>
+<button class="text-label-md font-label-md text-primary hover:underline" onclick="switchTab('log')">عرض السجل الكامل</button>
+</div>
+<div class="space-y-2.5">
+<div class="bg-surface-container rounded-xl p-3 border border-surface-container-highest flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-lg bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="local_drink">local_drink</span>
+</span>
+<div>
+<p class="text-label-md font-label-md text-on-surface">رضعة صناعية - ١٢٠ مل (آدم)</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">اليوم، ٠٢:٣٠ مساءً</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_left">chevron_left</span>
+</div>
+<div class="bg-surface-container rounded-xl p-3 border border-surface-container-highest flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-lg bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]" data-icon="bedtime">bedtime</span>
+</span>
+<div>
+<p class="text-label-md font-label-md text-on-surface">بداية قيلولة المساء (ليلى)</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">اليوم، ٠١:٤٥ مساءً</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_left">chevron_left</span>
+</div>
+<div class="bg-surface-container rounded-xl p-3 border border-surface-container-highest flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-lg bg-surface-container-high border border-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]" data-icon="baby_changing_station">baby_changing_station</span>
+</span>
+<div>
+<p class="text-label-md font-label-md text-on-surface">تغيير حفاضة - مبللة (آدم)</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">اليوم، ١٢:٥٠ ظهراً</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_left">chevron_left</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Placeholder Panels for the other 6 tabs -->
+<section class="tab-panel hidden bg-surface-container-low rounded-2xl border border-surface-container-highest p-6 text-center space-y-3" id="tab-feeding">
+<span class="material-symbols-outlined text-primary text-[40px]" data-icon="breastfeeding">breastfeeding</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">سجل الرضاعة التفصيلي</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">تتبع الرضاعة الطبيعية والصناعية وجدول الوجبات التكميلية لآدم وليلى.</p>
+</section>
+<section class="tab-panel hidden bg-surface-container-low rounded-2xl border border-surface-container-highest p-6 text-center space-y-3" id="tab-sleep">
+<span class="material-symbols-outlined text-tertiary text-[40px]" data-icon="bedtime">bedtime</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">تحليل وسجل النوم</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">مراقبة ساعات النوم الليلي والقيلولات اليومية وجودة النوم.</p>
+</section>
+<section class="tab-panel hidden bg-surface-container-low rounded-2xl border border-surface-container-highest p-6 text-center space-y-3" id="tab-diapers">
+<span class="material-symbols-outlined text-secondary text-[40px]" data-icon="baby_changing_station">baby_changing_station</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">سجل الحفاضات</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">متابعة عدد مرات التغيير اليومية ومؤشرات الترطيب والصحة.</p>
+</section>
+<section class="tab-panel hidden bg-surface-container-low rounded-2xl border border-surface-container-highest p-6 text-center space-y-3" id="tab-development">
+<span class="material-symbols-outlined text-primary text-[40px]" data-icon="dentistry">dentistry</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">التطور والأسنان</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">خريطة بزوغ الأسنان اللبنية والمهارات الحركية واللغوية.</p>
+</section>
+<section class="tab-panel hidden bg-surface-container-low rounded-2xl border border-surface-container-highest p-6 text-center space-y-3" id="tab-growth">
+<span class="material-symbols-outlined text-primary text-[40px]" data-icon="monitoring">monitoring</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">مراحل النمو والقياسات</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">منحنيات الوزن والطول ومحيط الرأس مقارنة بالمعدلات العالمية.</p>
+</section>
+<section class="tab-panel hidden bg-surface-container-low rounded-2xl border border-surface-container-highest p-6 text-center space-y-3" id="tab-log">
+<span class="material-symbols-outlined text-on-surface text-[40px]" data-icon="history">history</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">سجل اليوم الكامل</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">الخط الزمني الشامل لجميع الأنشطة اليومية للطفلين.</p>
+</section>
+</main>
+<!-- Floating Action Button (FAB) -->
+<button aria-label="إضافة سجل جديد" class="fixed bottom-24 left-4 md:left-8 z-40 h-14 px-5 rounded-2xl bg-primary-container hover:bg-primary-fixed-dim text-on-primary-fixed shadow-lg shadow-surface-container-lowest/90 flex items-center gap-2 font-label-lg text-label-lg font-bold transition-all active:scale-95" onclick="openAddModal()">
+<span class="material-symbols-outlined text-[24px]" data-icon="add">add</span>
+<span>إضافة سجل</span>
+</button>
+<!-- Child Selector & Quick Add Modal (Bottom Sheet) -->
+<div class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-surface-container-lowest/85 backdrop-blur-sm p-0 sm:p-4" id="addModal">
+<div class="w-full sm:max-w-md bg-surface-container-low rounded-t-3xl sm:rounded-2xl border border-surface-container-highest p-5 space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">إضافة نشاط رعاية جديد</h3>
+<button class="w-9 h-9 rounded-xl bg-surface-container-high border border-surface-container-highest text-on-surface-variant hover:text-on-surface flex items-center justify-center" onclick="closeAddModal()">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<!-- Child Selection: آدم أو ليلى أو التوأم -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface-variant mb-2">تحديد الطفل</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="child-select-btn h-11 rounded-xl bg-primary-container text-on-primary-fixed font-label-md text-label-md font-bold transition-all" onclick="selectModalChild(this, 'آدم')" type="button">آدم</button>
+<button class="child-select-btn h-11 rounded-xl bg-surface-container text-on-surface-variant border border-surface-container-highest font-label-md text-label-md transition-all" onclick="selectModalChild(this, 'ليلى')" type="button">ليلى</button>
+<button class="child-select-btn h-11 rounded-xl bg-surface-container text-on-surface-variant border border-surface-container-highest font-label-md text-label-md transition-all" onclick="selectModalChild(this, 'التوأم معاً')" type="button">التوأم معاً</button>
+</div>
+</div>
+<!-- Activity Type -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface-variant mb-2">نوع النشاط</label>
+<div class="grid grid-cols-2 gap-2">
+<button class="h-12 rounded-xl bg-surface-container hover:bg-surface-container-high border border-surface-container-highest text-on-surface flex items-center justify-center gap-2 text-label-md font-label-md" onclick="closeAddModal()" type="button">
+<span class="material-symbols-outlined text-primary" data-icon="breastfeeding">breastfeeding</span>
+<span>رضاعة</span>
+</button>
+<button class="h-12 rounded-xl bg-surface-container hover:bg-surface-container-high border border-surface-container-highest text-on-surface flex items-center justify-center gap-2 text-label-md font-label-md" onclick="closeAddModal()" type="button">
+<span class="material-symbols-outlined text-tertiary" data-icon="bedtime">bedtime</span>
+<span>نوم</span>
+</button>
+<button class="h-12 rounded-xl bg-surface-container hover:bg-surface-container-high border border-surface-container-highest text-on-surface flex items-center justify-center gap-2 text-label-md font-label-md" onclick="closeAddModal()" type="button">
+<span class="material-symbols-outlined text-secondary" data-icon="baby_changing_station">baby_changing_station</span>
+<span>حفاضة</span>
+</button>
+<button class="h-12 rounded-xl bg-surface-container hover:bg-surface-container-high border border-surface-container-highest text-on-surface flex items-center justify-center gap-2 text-label-md font-label-md" onclick="closeAddModal()" type="button">
+<span class="material-symbols-outlined text-primary" data-icon="monitoring">monitoring</span>
+<span>قياس نمو</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- BottomNavBar (Shared Component) -->
+<nav aria-label="التنقل الرئيسي" class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 pb-safe bg-surface-container-low/95 backdrop-blur-md border-t border-surface-container-highest shadow-[0_-4px_20px_rgba(10,14,23,0.85)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface rounded-xl transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">الرئيسية</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center bg-surface-container-high text-primary border border-surface-container-highest rounded-xl px-3 py-1.5 transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="child_friendly" style="font-variation-settings: 'FILL' 1;">child_friendly</span>
+<span class="text-label-sm font-label-sm mt-0.5 font-bold">الرعاية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface rounded-xl transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+<span class="text-label-sm font-label-sm mt-0.5">السجل الطبي</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface rounded-xl transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="text-label-sm font-label-sm mt-0.5">الميزانية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface rounded-xl transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+<span class="text-label-sm font-label-sm mt-0.5">الذكريات</span>
+</a>
+</nav>
+<script>
+    // 7 Tabs Switching
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    function switchTab(tabId) {
+      tabBtns.forEach(btn => {
+        if (btn.dataset.tab === tabId) {
+          btn.className = 'tab-btn shrink-0 h-9 px-4 rounded-xl text-label-lg font-label-lg bg-primary-container text-on-primary-fixed font-bold transition-all active:scale-95';
+        } else {
+          btn.className = 'tab-btn shrink-0 h-9 px-4 rounded-xl text-label-md font-label-md bg-surface-container text-on-surface-variant border border-surface-container-highest hover:text-on-surface transition-all active:scale-95';
+        }
+      });
+      tabPanels.forEach(panel => {
+        panel.classList.toggle('hidden', panel.id !== `tab-${tabId}`);
+      });
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    // Live Feeding Timer
+    let timerSeconds = 765; // 00:12:45
+    let timerRunning = true;
+    const timerDisplay = document.getElementById('feedingTimerDisplay');
+    const timerIcon = document.getElementById('timerIcon');
+    const timerBtnText = document.getElementById('timerBtnText');
+
+    function formatTime(sec) {
+      const h = String(Math.floor(sec / 3600)).padStart(2, '0');
+      const m = String(Math.floor((sec % 3600) / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${h}:${m}:${s}`;
+    }
+
+    setInterval(() => {
+      if (timerRunning) {
+        timerSeconds++;
+        timerDisplay.textContent = formatTime(timerSeconds);
+      }
+    }, 1000);
+
+    function toggleFeedingTimer() {
+      timerRunning = !timerRunning;
+      timerIcon.textContent = timerRunning ? 'pause' : 'play_arrow';
+      timerBtnText.textContent = timerRunning ? 'إيقاف مؤقت' : 'استئناف';
+    }
+
+    function resetFeedingTimer() {
+      timerSeconds = 0;
+      timerDisplay.textContent = formatTime(timerSeconds);
+    }
+
+    function selectSide(el) {
+      document.querySelectorAll('.side-chip').forEach(chip => {
+        chip.className = 'side-chip h-8 px-3 rounded-lg text-label-md font-label-md bg-surface-container-high text-on-surface-variant border border-surface-container-highest transition-all';
+      });
+      el.className = 'side-chip h-8 px-3 rounded-lg text-label-md font-label-md bg-primary-container text-on-primary-fixed font-bold transition-all';
+    }
+
+    // Auto-generate growth stages
+    function triggerAutoGrowth() {
+      const toast = document.getElementById('growthToast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+
+    // FAB Modal
+    const addModal = document.getElementById('addModal');
+    function openAddModal() {
+      addModal.classList.remove('hidden');
+      addModal.classList.add('flex');
+    }
+    function closeAddModal() {
+      addModal.classList.add('hidden');
+      addModal.classList.remove('flex');
+    }
+    function selectModalChild(el, name) {
+      document.querySelectorAll('.child-select-btn').forEach(btn => {
+        btn.className = 'child-select-btn h-11 rounded-xl bg-surface-container text-on-surface-variant border border-surface-container-highest font-label-md text-label-md transition-all';
+      });
+      el.className = 'child-select-btn h-11 rounded-xl bg-primary-container text-on-primary-fixed font-label-md text-label-md font-bold transition-all';
+      document.getElementById('activeChildBadge').textContent = name;
+    }
+  </script>
+</body></html>

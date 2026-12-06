@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>معاينة تقرير الطبيب PDF - رفيق الطفل</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed-variant": "#5a4300",
+            "on-secondary-fixed-variant": "#004c69",
+            "on-error": "#690005",
+            "on-surface": "#dfe2ef",
+            "error-container": "#93000a",
+            "on-tertiary": "#003824",
+            "surface-container-lowest": "#0a0e17",
+            "secondary-fixed-dim": "#7bd0ff",
+            "on-primary-fixed": "#251a00",
+            "secondary-fixed": "#c4e7ff",
+            "surface-variant": "#31353f",
+            "on-surface-variant": "#d3c5ac",
+            "on-secondary": "#00354a",
+            "background": "#0f131c",
+            "secondary-container": "#00a6e0",
+            "tertiary-container": "#40d399",
+            "tertiary-fixed-dim": "#4edea3",
+            "primary-container": "#eab308",
+            "inverse-surface": "#dfe2ef",
+            "on-tertiary-fixed": "#002113",
+            "outline": "#9b8f79",
+            "surface-container-low": "#181b25",
+            "primary-fixed-dim": "#f7be1d",
+            "inverse-on-surface": "#2c303a",
+            "on-error-container": "#ffdad6",
+            "surface-bright": "#353943",
+            "surface-container-high": "#262a34",
+            "tertiary": "#62f0b3",
+            "tertiary-fixed": "#6ffbbe",
+            "on-secondary-container": "#00374d",
+            "surface": "#0f131c",
+            "primary": "#ffd165",
+            "surface-dim": "#0f131c",
+            "on-secondary-fixed": "#001e2c",
+            "surface-container": "#1c1f29",
+            "surface-container-highest": "#31353f",
+            "on-tertiary-fixed-variant": "#005236",
+            "outline-variant": "#4f4633",
+            "secondary": "#7bd0ff",
+            "primary-fixed": "#ffdf9a",
+            "error": "#ffb4ab",
+            "on-primary": "#3f2e00",
+            "on-background": "#dfe2ef",
+            "inverse-primary": "#785a00",
+            "on-tertiary-container": "#00563a",
+            "on-primary-container": "#604700",
+            "surface-tint": "#f7be1d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "gutter": "0.75rem",
+            "margin": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "label-md": [
+              "IBM Plex Sans Arabic"
+            ],
+            "label-lg": [
+              "IBM Plex Sans Arabic"
+            ],
+            "title-md": [
+              "IBM Plex Sans Arabic"
+            ],
+            "body-lg": [
+              "IBM Plex Sans Arabic"
+            ],
+            "headline-sm": [
+              "Cairo"
+            ],
+            "headline-md": [
+              "Cairo"
+            ],
+            "label-sm": [
+              "IBM Plex Sans Arabic"
+            ],
+            "headline-lg": [
+              "Cairo"
+            ],
+            "body-sm": [
+              "IBM Plex Sans Arabic"
+            ],
+            "body-md": [
+              "IBM Plex Sans Arabic"
+            ]
+          },
+          "fontSize": {
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "fontWeight": "500"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "600"
+              }
+            ],
+            "title-md": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "600"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "18px",
+              {
+                "lineHeight": "26px",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-md": [
+              "22px",
+              {
+                "lineHeight": "32px",
+                "fontWeight": "700"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg": [
+              "28px",
+              {
+                "lineHeight": "38px",
+                "fontWeight": "700"
+              }
+            ],
+            "body-sm": [
+              "12px",
+              {
+                "lineHeight": "18px",
+                "fontWeight": "400"
+              }
+            ],
+            "body-md": [
+              "14px",
+              {
+                "lineHeight": "22px",
+                "fontWeight": "400"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #0f131c;
+      color: #dfe2ef;
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen pb-28">
+<!-- Focused Sub-Page Top Bar -->
+<header class="sticky top-0 z-40 bg-surface-container-low/95 backdrop-blur-md px-5 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button aria-label="رجوع" class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high active:scale-95 transition-all duration-200 border border-outline-variant/30" onclick="window.history.back()" type="button">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface">معاينة تقرير الطبيب</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">نسخة PDF جاهزة للطباعة والمشاركة</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm border border-primary-container/30">
+        صفحة 1 من 1
+      </span>
+</div>
+</header>
+<!-- Main Content: PDF Preview Sheet -->
+<main class="px-5 pt-4 max-w-3xl mx-auto">
+<!-- PDF Paper Container -->
+<article class="bg-surface-container-low rounded-2xl border border-outline-variant/40 shadow-2xl overflow-hidden">
+<!-- Document Header Banner -->
+<div class="bg-surface-container p-5 border-b border-outline-variant/30">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-3.5">
+<img class="w-14 h-14 rounded-2xl object-cover border border-primary-container/40 bg-surface-container-high shrink-0" data-alt="A serene, warm portrait of an 8-month-old Arab baby boy with soft dark hair and gentle expression, photographed in low-key studio lighting with a dark midnight slate background, matching a minimalist dark-mode medical companion aesthetic with subtle champagne gold highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb1vAw7HUR4LV34P27xnKhSiboND92FnIMDn6TlhLKebpEJdw7jaoTVT9lv1_dF92upsZIJLGWo-d0trhyPV0QtxPHfXnKB6jw37a1W9YfRxUJlFaxRbd3vQxtO3UWfvI2IaeZceKsOaHXQWbxo8oBkfi5hdMg5hcUH-2cjLYHvFuO9c9KKjoT7zS960At6Mqxok0aXlWy8Y3x2iefIhHhGTKNsSQ22k6A0rgo_vk"/>
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md text-primary">آدم</h2>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container/15 text-secondary font-label-sm text-label-sm border border-secondary-container/30">8 أشهر</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">التقرير الطبي الشامل • زيارة طبيب الأطفال</p>
+</div>
+</div>
+<div class="text-left shrink-0">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">تاريخ التقرير</span>
+<span class="font-label-lg text-label-lg text-on-surface">14 مايو 2025</span>
+</div>
+</div>
+<!-- Quick Vitals Strip -->
+<div class="grid grid-cols-3 gap-2.5 mt-4 pt-4 border-t border-outline-variant/20">
+<div class="bg-surface-container-low/80 rounded-xl p-2.5 border border-outline-variant/20 text-center">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">فصيلة الدم</span>
+<span class="font-title-md text-title-md text-on-surface mt-0.5 block" dir="ltr">O+</span>
+</div>
+<div class="bg-surface-container-low/80 rounded-xl p-2.5 border border-outline-variant/20 text-center">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">الحساسية</span>
+<span class="font-label-lg text-label-lg text-tertiary mt-0.5 block">لا يوجد</span>
+</div>
+<div class="bg-surface-container-low/80 rounded-xl p-2.5 border border-outline-variant/20 text-center">
+<span class="block font-label-sm text-label-sm text-on-surface-variant">رقم الملف</span>
+<span class="font-label-lg text-label-lg text-on-surface mt-0.5 block" dir="ltr">#AD-0825</span>
+</div>
+</div>
+</div>
+<!-- Document Body Sections -->
+<div class="p-5 space-y-5">
+<!-- 1. WHO Growth Summary -->
+<section>
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="monitoring">monitoring</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">ملخص النمو (WHO)</h3>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-container/15 text-tertiary font-label-sm text-label-sm">نمو طبيعي</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+<!-- Weight -->
+<div class="bg-surface-container rounded-xl p-3.5 border border-outline-variant/25">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">الوزن</span>
+<span class="font-label-sm text-label-sm text-tertiary">المئيني 55%</span>
+</div>
+<div class="mt-1.5 flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-on-surface">8.6</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">كجم</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full mt-2.5 overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 55%"></div>
+</div>
+</div>
+<!-- Height -->
+<div class="bg-surface-container rounded-xl p-3.5 border border-outline-variant/25">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">الطول</span>
+<span class="font-label-sm text-label-sm text-secondary">المئيني 68%</span>
+</div>
+<div class="mt-1.5 flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-on-surface">71.2</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">سم</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full mt-2.5 overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 68%"></div>
+</div>
+</div>
+<!-- Head Circumference -->
+<div class="bg-surface-container rounded-xl p-3.5 border border-outline-variant/25">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">محيط الرأس</span>
+<span class="font-label-sm text-label-sm text-primary">المئيني 50%</span>
+</div>
+<div class="mt-1.5 flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-on-surface">44.5</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">سم</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full mt-2.5 overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 50%"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Vaccinations & Medications Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Vaccinations -->
+<section class="bg-surface-container rounded-xl p-4 border border-outline-variant/25">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="vaccines">vaccines</span>
+<h3 class="font-title-md text-title-md text-on-surface">سجل التطعيمات</h3>
+</div>
+<div class="space-y-2.5">
+<div class="flex items-center justify-between py-1.5 border-b border-outline-variant/20">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">تطعيمات 6 أشهر</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">الخماسي + شلل الأطفال + الروتا</p>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-container/15 text-tertiary font-label-sm text-label-sm shrink-0">مكتمل</span>
+</div>
+<div class="flex items-center justify-between py-1.5">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">تطعيم 9 أشهر</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">فيتامين أ + شلل الأطفال</p>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm shrink-0">بعد 4 أسابيع</span>
+</div>
+</div>
+</section>
+<!-- Medications & Temperature -->
+<section class="bg-surface-container rounded-xl p-4 border border-outline-variant/25">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="thermostat">thermostat</span>
+<h3 class="font-title-md text-title-md text-on-surface">الأدوية والحرارة</h3>
+</div>
+<div class="space-y-2.5">
+<div class="flex items-center justify-between py-1.5 border-b border-outline-variant/20">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">متوسط الحرارة (7 أيام)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">آخر قياس: اليوم 08:30 ص</p>
+</div>
+<span class="font-title-md text-title-md text-tertiary" dir="ltr">37.1 °C</span>
+</div>
+<div class="flex items-center justify-between py-1.5">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">فيتامين د3 (نقط)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">400 وحدة دولية يومياً</p>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container/15 text-secondary font-label-sm text-label-sm shrink-0">منتظم</span>
+</div>
+</div>
+</section>
+</div>
+<!-- 3. Lab Results -->
+<section class="bg-surface-container rounded-xl p-4 border border-outline-variant/25">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="biotech">biotech</span>
+<h3 class="font-title-md text-title-md text-on-surface">التحاليل المخبرية</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">آخر تحديث: 2 مايو 2025</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg p-3 border border-outline-variant/20">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">الهيموجلوبين (HGB)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">المعدل الطبيعي: 10.5 - 13.5</p>
+</div>
+<span class="font-title-md text-title-md text-tertiary" dir="ltr">11.8 g/dL</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg p-3 border border-outline-variant/20">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">مخزون الحديد (Ferritin)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">المعدل الطبيعي: 12 - 140</p>
+</div>
+<span class="font-title-md text-title-md text-tertiary" dir="ltr">42 ng/mL</span>
+</div>
+</div>
+</section>
+<!-- 4. Doctor Questions -->
+<section class="bg-surface-container rounded-xl p-4 border border-outline-variant/25">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="help_outline">help_outline</span>
+<h3 class="font-title-md text-title-md text-on-surface">أسئلة للطبيب</h3>
+</div>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface">
+<li class="flex items-start gap-2.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container mt-2.5 shrink-0"></span>
+<span>هل يمكن إدخال البروتينات (السمك والبيض) في وجبات آدم هذا الشهر؟</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container mt-2.5 shrink-0"></span>
+<span>ما هي الجرعة المناسبة لمكمل الحديد الوقائي في عمر 8 أشهر؟</span>
+</li>
+</ul>
+</section>
+</div>
+<!-- Document Footer -->
+<footer class="bg-surface-container/60 px-5 py-3 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">تم إنشاء التقرير بواسطة تطبيق رفيق الطفل</span>
+<span class="font-label-sm text-label-sm text-primary">نسخة موثقة للمراجعة الطبية</span>
+</footer>
+</article>
+</main>
+<!-- Prominent Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-surface-container-low/95 backdrop-blur-md border-t border-outline-variant/30 px-5 py-3.5">
+<div class="max-w-3xl mx-auto flex items-center gap-3">
+<button class="flex-1 min-h-[48px] rounded-xl bg-primary-container text-on-primary-fixed font-label-lg text-label-lg flex items-center justify-center gap-2 hover:opacity-95 active:scale-95 transition-all duration-200 shadow-lg" onclick="handleExportPDF()" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="picture_as_pdf">picture_as_pdf</span>
+<span>تصدير PDF</span>
+</button>
+<button class="flex-1 min-h-[48px] rounded-xl bg-tertiary-container/15 text-tertiary border border-tertiary/30 font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-tertiary-container/25 active:scale-95 transition-all duration-200" onclick="handleShareWhatsApp()" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="share">share</span>
+<span>مشاركة عبر واتساب</span>
+</button>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-surface-container-highest text-on-surface border border-primary-container/40 shadow-xl font-label-lg text-label-lg flex items-center gap-2" id="toast">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="check_circle">check_circle</span>
+<span id="toast-message"></span>
+</div>
+<script>
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3000);
+    }
+
+    function handleExportPDF() {
+      showToast('تم تجهيز وحفظ ملف PDF بنجاح');
+    }
+
+    function handleShareWhatsApp() {
+      showToast('جاري فتح واتساب لمشاركة تقرير آدم الطبي...');
+    }
+  </script>
+</body></html>

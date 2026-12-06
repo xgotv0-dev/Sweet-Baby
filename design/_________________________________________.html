@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>رفيق الطفل - الذكريات والتقويم والملف الشامل</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-primary-fixed-variant": "#5a4300",
+          "on-secondary-fixed-variant": "#004c69",
+          "on-error": "#690005",
+          "on-surface": "#dfe2ef",
+          "error-container": "#93000a",
+          "on-tertiary": "#003824",
+          "surface-container-lowest": "#0a0e17",
+          "secondary-fixed-dim": "#7bd0ff",
+          "on-primary-fixed": "#251a00",
+          "secondary-fixed": "#c4e7ff",
+          "surface-variant": "#31353f",
+          "on-surface-variant": "#d3c5ac",
+          "on-secondary": "#00354a",
+          "background": "#0f131c",
+          "secondary-container": "#00a6e0",
+          "tertiary-container": "#40d399",
+          "tertiary-fixed-dim": "#4edea3",
+          "primary-container": "#eab308",
+          "inverse-surface": "#dfe2ef",
+          "on-tertiary-fixed": "#002113",
+          "outline": "#9b8f79",
+          "surface-container-low": "#181b25",
+          "primary-fixed-dim": "#f7be1d",
+          "inverse-on-surface": "#2c303a",
+          "on-error-container": "#ffdad6",
+          "surface-bright": "#353943",
+          "surface-container-high": "#262a34",
+          "tertiary": "#62f0b3",
+          "tertiary-fixed": "#6ffbbe",
+          "on-secondary-container": "#00374d",
+          "surface": "#0f131c",
+          "primary": "#ffd165",
+          "surface-dim": "#0f131c",
+          "on-secondary-fixed": "#001e2c",
+          "surface-container": "#1c1f29",
+          "surface-container-highest": "#31353f",
+          "on-tertiary-fixed-variant": "#005236",
+          "outline-variant": "#4f4633",
+          "secondary": "#7bd0ff",
+          "primary-fixed": "#ffdf9a",
+          "error": "#ffb4ab",
+          "on-primary": "#3f2e00",
+          "on-background": "#dfe2ef",
+          "inverse-primary": "#785a00",
+          "on-tertiary-container": "#00563a",
+          "on-primary-container": "#604700",
+          "surface-tint": "#f7be1d"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-lg": "1.5rem",
+          "space-xl": "2rem",
+          "space-sm": "0.5rem",
+          "gutter": "0.75rem",
+          "margin": "1.25rem",
+          "space-xs": "0.25rem",
+          "space-md": "1rem"
+        },
+        "fontFamily": {
+          "label-md": ["IBM Plex Sans Arabic", "sans-serif"],
+          "label-lg": ["IBM Plex Sans Arabic", "sans-serif"],
+          "title-md": ["IBM Plex Sans Arabic", "sans-serif"],
+          "body-lg": ["IBM Plex Sans Arabic", "sans-serif"],
+          "headline-sm": ["Cairo", "sans-serif"],
+          "headline-md": ["Cairo", "sans-serif"],
+          "label-sm": ["IBM Plex Sans Arabic", "sans-serif"],
+          "headline-lg": ["Cairo", "sans-serif"],
+          "body-sm": ["IBM Plex Sans Arabic", "sans-serif"],
+          "body-md": ["IBM Plex Sans Arabic", "sans-serif"]
+        },
+        "fontSize": {
+          "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+          "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+          "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+          "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+          "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+          "headline-md": ["22px", { "lineHeight": "32px", "fontWeight": "700" }],
+          "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+          "headline-lg": ["28px", { "lineHeight": "38px", "fontWeight": "700" }],
+          "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+          "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }]
+        }
+      }
+    }
+  }
+</script>
+<style>
+    body {
+      font-family: 'IBM Plex Sans Arabic', 'Cairo', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      min-height: max(884px, 100dvh);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .pb-safe {
+      padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 bg-surface-container-lowest/95 backdrop-blur-md border-b border-outline-variant/40 flex justify-between items-center w-full px-4 py-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high border border-outline-variant/40 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="child_care">child_care</span>
+</div>
+<h1 class="text-headline-sm font-headline-sm font-bold tracking-tight text-primary">رفيق الطفل</h1>
+</div>
+<!-- Desktop Navigation Cluster -->
+<nav class="hidden md:flex items-center gap-2">
+<a class="px-3 py-2 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="home">home</span>
+<span>الرئيسية</span>
+</a>
+<a class="px-3 py-2 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="child_friendly">child_friendly</span>
+<span>الرعاية</span>
+</a>
+<a class="px-3 py-2 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="medical_services">medical_services</span>
+<span>السجل الطبي</span>
+</a>
+<a class="px-3 py-2 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span>الميزانية</span>
+</a>
+<a class="px-3 py-2 rounded-xl font-label-lg text-label-lg bg-surface-container-high border border-primary/40 text-primary font-bold transition-all duration-200 flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="photo_library" style="font-variation-settings: 'FILL' 1;">photo_library</span>
+<span>الذكريات</span>
+</a>
+</nav>
+<button aria-label="الإشعارات" class="relative w-11 h-11 rounded-xl bg-surface-container-high border border-outline-variant/40 flex items-center justify-center text-on-surface hover:text-primary active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2.5 left-2.5 w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-6xl mx-auto px-4 md:px-6 pt-4 pb-28 md:pb-12 space-y-5">
+<!-- Screen Title & Subtitle -->
+<section class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<h2 class="font-headline-md text-headline-md md:font-headline-lg md:text-headline-lg text-on-surface">الذكريات والتقويم والملف الشامل</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">كل تفاصيل العائلة، اللحظات الثمينة، والمهام اليومية في مكان واحد</p>
+</div>
+<button class="h-11 px-4 rounded-xl bg-primary-container text-on-primary-fixed font-label-lg text-label-lg flex items-center justify-center gap-2 active:scale-95 transition-all duration-200 self-start sm:self-auto shadow-sm" onclick="openQuickAddModal()">
+<span class="material-symbols-outlined text-xl" data-icon="add_circle">add_circle</span>
+<span>إضافة ذكرى أو مهمة</span>
+</button>
+</section>
+<!-- Primary 4 Tabs -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist">
+<button aria-selected="true" class="tab-btn shrink-0 h-11 px-4 rounded-xl font-label-lg text-label-lg bg-primary-container text-on-primary-fixed flex items-center gap-2 transition-all duration-200" id="tab-btn-profile" onclick="switchMainTab('profile')" role="tab">
+<span class="material-symbols-outlined text-xl" data-icon="folder_shared">folder_shared</span>
+<span>الملف الشامل</span>
+</button>
+<button aria-selected="false" class="tab-btn shrink-0 h-11 px-4 rounded-xl font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/40 hover:text-on-surface flex items-center gap-2 transition-all duration-200" id="tab-btn-memories" onclick="switchMainTab('memories')" role="tab">
+<span class="material-symbols-outlined text-xl" data-icon="photo_library">photo_library</span>
+<span>الذكريات والملاحظات</span>
+</button>
+<button aria-selected="false" class="tab-btn shrink-0 h-11 px-4 rounded-xl font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/40 hover:text-on-surface flex items-center gap-2 transition-all duration-200" id="tab-btn-calendar" onclick="switchMainTab('calendar')" role="tab">
+<span class="material-symbols-outlined text-xl" data-icon="calendar_month">calendar_month</span>
+<span>التقويم والوسوم</span>
+</button>
+<button aria-selected="false" class="tab-btn shrink-0 h-11 px-4 rounded-xl font-label-lg text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant/40 hover:text-on-surface flex items-center gap-2 transition-all duration-200" id="tab-btn-todos" onclick="switchMainTab('todos')" role="tab">
+<span class="material-symbols-outlined text-xl" data-icon="checklist">checklist</span>
+<span>قائمة المهام لا تنسَ</span>
+</button>
+</div>
+<!-- TAB 1: الملف الشامل (Comprehensive Profile) -->
+<section class="tab-panel space-y-5" id="tab-profile">
+<!-- Family Member Switcher -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-2xl p-4">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-lg text-label-lg text-on-surface-variant">اختر فرد العائلة لعرض ملفه الشامل</span>
+<span class="font-label-sm text-label-sm text-tertiary bg-surface-container-high px-2.5 py-1 rounded-lg border border-tertiary/30">مزامنة شاملة</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+<button class="member-btn flex items-center gap-3 p-3 rounded-xl bg-surface-container-high border-2 border-primary text-right transition-all duration-200 active:scale-95" id="member-adam" onclick="selectMember('adam')">
+<div class="w-11 h-11 rounded-full bg-primary-container/20 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="face">face</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">آدم</div>
+<div class="font-body-sm text-body-sm text-primary">رضيع • 8 أشهر</div>
+</div>
+</button>
+<button class="member-btn flex items-center gap-3 p-3 rounded-xl bg-surface-container-low border border-outline-variant/40 text-right hover:border-primary/50 transition-all duration-200 active:scale-95" id="member-layla" onclick="selectMember('layla')">
+<div class="w-11 h-11 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="face_3">face_3</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">ليلى</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">طفلة • 4 سنوات</div>
+</div>
+</button>
+<button class="member-btn flex items-center gap-3 p-3 rounded-xl bg-surface-container-low border border-outline-variant/40 text-right hover:border-primary/50 transition-all duration-200 active:scale-95" id="member-father" onclick="selectMember('father')">
+<div class="w-11 h-11 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">الأب</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">ولي الأمر</div>
+</div>
+</button>
+<button class="member-btn flex items-center gap-3 p-3 rounded-xl bg-surface-container-low border border-outline-variant/40 text-right hover:border-primary/50 transition-all duration-200 active:scale-95" id="member-mother" onclick="selectMember('mother')">
+<div class="w-11 h-11 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="woman">woman</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">الأم</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">ولية الأمر</div>
+</div>
+</button>
+</div>
+</div>
+<!-- Aggregated Bento Grid for Selected Member -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Health Card (الصحة) -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-2xl p-4 flex flex-col justify-between gap-4 border-r-4 border-r-tertiary">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" data-icon="medical_services">medical_services</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">الصحة</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-high px-2 py-1 rounded-lg border border-outline-variant/30">السجل الطبي</span>
+</div>
+<div class="space-y-2.5">
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/40">
+<div class="font-body-sm text-body-sm text-on-surface-variant">الموعد القادم</div>
+<div class="font-label-lg text-label-lg text-on-surface mt-0.5" id="health-next">تطعيم 9 أشهر • 15 رمضان</div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="bg-surface-container-low rounded-xl p-2.5 border border-outline-variant/40">
+<div class="font-body-sm text-body-sm text-on-surface-variant">الوزن</div>
+<div class="font-label-lg text-label-lg text-tertiary" id="health-weight">8.6 كجم</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-2.5 border border-outline-variant/40">
+<div class="font-body-sm text-body-sm text-on-surface-variant">الحرارة</div>
+<div class="font-label-lg text-label-lg text-on-surface" id="health-temp">36.7 °م</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Care Card (الرعاية) -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-2xl p-4 flex flex-col justify-between gap-4 border-r-4 border-r-secondary">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="child_friendly">child_friendly</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">الرعاية</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-high px-2 py-1 rounded-lg border border-outline-variant/30">اليوم</span>
+</div>
+<div class="space-y-2.5">
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/40">
+<div class="font-body-sm text-body-sm text-on-surface-variant">آخر نشاط مسجل</div>
+<div class="font-label-lg text-label-lg text-on-surface mt-0.5" id="care-last">رضاعة طبيعية • قبل 45 دقيقة</div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="bg-surface-container-low rounded-xl p-2.5 border border-outline-variant/40">
+<div class="font-body-sm text-body-sm text-on-surface-variant">النوم</div>
+<div class="font-label-lg text-label-lg text-secondary" id="care-sleep">11.5 ساعة</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-2.5 border border-outline-variant/40">
+<div class="font-body-sm text-body-sm text-on-surface-variant">المتابعة</div>
+<div class="font-label-lg text-label-lg text-on-surface" id="care-count">6 مرات</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Expenses Card (المصروفات) -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-2xl p-4 flex flex-col justify-between gap-4 border-r-4 border-r-primary">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="account_balance_wallet">account_balance_wallet</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">المصروفات</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-high px-2 py-1 rounded-lg border border-outline-variant/30">هذا الشهر</span>
+</div>
+<div class="space-y-3">
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/40">
+<div class="font-body-sm text-body-sm text-on-surface-variant">إجمالي الإنفاق</div>
+<div class="font-headline-md text-headline-md text-primary mt-0.5" id="expense-total">1,450 ر.س</div>
+</div>
+<div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant mb-1.5">
+<span>الميزانية المخصصة</span>
+<span id="expense-percent">72%</span>
+</div>
+<div class="w-full h-2 bg-surface-container-low rounded-full overflow-hidden border border-outline-variant/20">
+<div class="h-full bg-primary-container rounded-full" id="expense-bar" style="width: 72%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Memories Summary Card (الذكريات) -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-2xl p-4 flex flex-col justify-between gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="photo_library">photo_library</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">الذكريات</h3>
+</div>
+<span class="font-label-sm text-label-sm text-primary bg-surface-container-high px-2 py-1 rounded-lg border border-outline-variant/30" id="memory-count">24 ذكرى</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 border border-outline-variant/40 space-y-1.5">
+<div class="font-body-sm text-body-sm text-primary">أحدث إنجاز</div>
+<div class="font-label-lg text-label-lg text-on-surface" id="memory-latest">أول مرة يجلس بمفرده دون مساعدة!</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant" id="memory-date">منذ 3 أيام • ألبوم العائلة</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TAB 2: الذكريات والملاحظات (Memories & Notes) -->
+<section class="tab-panel hidden space-y-5" id="tab-memories">
+<!-- Quick Note Card -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-2xl p-4 space-y-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="edit_note">edit_note</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">تدوين ملاحظة أو ذكرى سريعة</h3>
+</div>
+<div class="flex flex-col sm:flex-row gap-3">
+<input class="flex-1 h-12 px-4 rounded-xl bg-surface-container-low border border-outline-variant/50 text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md focus:outline-none focus:border-primary" placeholder="اكتب لحظة جميلة أو ملاحظة عائلية..." type="text"/>
+<button class="h-12 px-6 rounded-xl bg-primary-container text-on-primary-fixed font-label-lg text-label-lg shrink-0 active:scale-95 transition-all duration-200">حفظ الذكرى</button>
+</div>
+</div>
+<!-- Photo Album Bento Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<article class="bg-surface-container border border-outline-variant/40 rounded-2xl overflow-hidden flex flex-col">
+<img class="w-full h-48 object-cover" data-alt="A heartwarming nocturnal scene of a sleeping Arab baby boy wrapped in a soft navy blue and warm gold embroidered blanket inside a serene dark nursery. Gentle warm golden lamp light illuminates his peaceful face, creating a calm, luxurious royal navy and gold family aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqKMQXetxgBQFSiCK6IYgUcYppG6JUFkr2BLQnyJjt6vQzicxa5BGHC_tGvsw6QmbUqAaS8MoFARg7b1Bv3xn6LWeLlDGbcCm7XxFm1JxxX_spBZRd48ae1V6yja5-BKYdlo52eXAvtYPV1rUGYrD4UNiPBFuTEg02qWrNk-_LIKfI60KWAZi417tAFlLazPyU9WUJv7Eq19oeSueKUCu_46VeDOvG6gSy8z8qJVI"/>
+<div class="p-4 space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary bg-surface-container-high px-2.5 py-1 rounded-lg border border-outline-variant/30">آدم • 8 أشهر</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">12 رمضان</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">نوم هادئ بعد الرضاعة المسائية</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">نام مباشرة على صوت التلاوة الهادئ في الغرفة.</p>
+</div>
+</article>
+<article class="bg-surface-container border border-outline-variant/40 rounded-2xl overflow-hidden flex flex-col">
+<img class="w-full h-48 object-cover" data-alt="A joyful young Arab girl smiling warmly while drawing with golden crayons on a dark wooden table in a cozy evening living room. Soft ambient golden lighting contrasts with deep navy blue interior accents, evoking warmth, family love, and nocturnal serenity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL2J-UpDN1tUubXQKs23WqRlc43RDDPs8nrSKUADl2AaIQrlxRmAxD7utGhGV12w3Zg2daqXIH69nWQl0PtPbiOujjMQw0vRYUucwVcvaoxlSkiMuHs0jT95KiA-yzfIGqNmYNfik-qdGLyItKIk6V1nVddcxpVmoVgd1_rctnHkjAiWRnf3bfiov6olvgFFF84oSnh3jSrnaP3paIpcIqRzDH0FyfPBNK5NyzDj4"/>
+<div class="p-4 space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary bg-surface-container-high px-2.5 py-1 rounded-lg border border-outline-variant/30">ليلى • 4 سنوات</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">9 رمضان</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">أول رسمة للعائلة كاملة</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">رسمت نفسها بجانب آدم والأب والأم بألوان ذهبية.</p>
+</div>
+</article>
+<article class="bg-surface-container border border-outline-variant/40 rounded-2xl overflow-hidden flex flex-col">
+<img class="w-full h-48 object-cover" data-alt="A serene family gathering around a warm lantern-lit table during a quiet evening at home. Deep royal navy shadows blend with soft metallic gold highlights, capturing an intimate, comforting atmosphere of togetherness and care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMFEMEJg6HLKWCb1U6dcRSpdFAUgG8aWPKnUhvNf4vQ-EtC3UwCoVpcZjDr44DueFaop0yPA8ctzj9iVsubml8-Ap5CxTETod_J5sRXKy6ZNAMZGMSDvc56Em9OsjK5kZzD04lx_pULt0z5hkwwEYwh9sslo9Y9NJBzqNsdTozXTJ2vWEninbw9PECwlsjmXlL8Sm_h2Kxz6aYeAu_cj3omJtOJroMwMGne30mbtw"/>
+<div class="p-4 space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary bg-surface-container-high px-2.5 py-1 rounded-lg border border-outline-variant/30">العائلة</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">5 رمضان</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">أمسية عائلية دافئة</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">جلسة سمر وقراءة قصص ما قبل النوم مع الأطفال.</p>
+</div>
+</article>
+</div>
+</section>
+<!-- TAB 3: التقويم والوسوم (Calendar & Tags) -->
+<section class="tab-panel hidden space-y-5" id="tab-calendar">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+<!-- Calendar Widget -->
+<div class="lg:col-span-2 bg-surface-container border border-outline-variant/40 rounded-2xl p-4 space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">رمضان 1446 هـ</h3>
+<div class="flex items-center gap-2">
+<button class="w-9 h-9 rounded-lg bg-surface-container-high border border-outline-variant/40 flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+<span class="material-symbols-outlined text-lg" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="w-9 h-9 rounded-lg bg-surface-container-high border border-outline-variant/40 flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+<span class="material-symbols-outlined text-lg" data-icon="chevron_left">chevron_left</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-2 text-center font-label-md text-label-md text-on-surface-variant">
+<div>ح</div><div>ن</div><div>ث</div><div>ر</div><div>خ</div><div>ج</div><div>س</div>
+</div>
+<div class="grid grid-cols-7 gap-2 text-center font-body-md text-body-md">
+<div class="py-2 rounded-xl text-on-surface-variant/40">29</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">1</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">2</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">3</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">4</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface relative">5<span class="w-1.5 h-1.5 rounded-full bg-primary-container absolute bottom-1 left-1/2 -translate-x-1/2"></span></div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">6</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">7</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">8</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface relative">9<span class="w-1.5 h-1.5 rounded-full bg-primary-container absolute bottom-1 left-1/2 -translate-x-1/2"></span></div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">10</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">11</div>
+<div class="py-2 rounded-xl bg-primary-container text-on-primary-fixed font-bold">12</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">13</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">14</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface relative border border-primary/50">15<span class="w-1.5 h-1.5 rounded-full bg-primary-container absolute bottom-1 left-1/2 -translate-x-1/2"></span></div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">16</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">17</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">18</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">19</div>
+<div class="py-2 rounded-xl bg-surface-container-low text-on-surface">20</div>
+</div>
+</div>
+<!-- Tags & Upcoming Events -->
+<div class="bg-surface-container border border-outline-variant/40 rounded-2xl p-4 space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">الوسوم والتصنيفات</h3>
+<div class="flex flex-wrap gap-2">
+<button class="h-8 px-3 rounded-lg bg-primary-container text-on-primary-fixed font-label-md text-label-md">الكل</button>
+<button class="h-8 px-3 rounded-lg bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md hover:text-on-surface">#تطعيمات</button>
+<button class="h-8 px-3 rounded-lg bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md hover:text-on-surface">#إنجازات</button>
+<button class="h-8 px-3 rounded-lg bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md hover:text-on-surface">#مواعيد_طبية</button>
+<button class="h-8 px-3 rounded-lg bg-surface-container-low border border-outline-variant/40 text-on-surface-variant font-label-md text-label-md hover:text-on-surface">#مناسبات</button>
+</div>
+<div class="pt-2 space-y-2.5">
+<div class="bg-surface-container-low border border-outline-variant/40 rounded-xl p-3 flex items-center justify-between">
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">تطعيم آدم (9 أشهر)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">15 رمضان • #تطعيمات</div>
+</div>
+<span class="material-symbols-outlined text-tertiary" data-icon="vaccines">vaccines</span>
+</div>
+<div class="bg-surface-container-low border border-outline-variant/40 rounded-xl p-3 flex items-center justify-between">
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">حفل روضة ليلى</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">20 رمضان • #مناسبات</div>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="celebration">celebration</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TAB 4: قائمة المهام لا تنسَ (To-Do List) -->
+<section class="tab-panel hidden space-y-4" id="tab-todos">
+<div class="bg-surface-container border border-outline-variant/40 rounded-2xl p-4 space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="notifications_active">notifications_active</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">قائمة المهام (لا تنسَ)</h3>
+</div>
+<span class="font-label-sm text-label-sm text-primary bg-surface-container-high px-2.5 py-1 rounded-lg border border-outline-variant/40">3 مهام متبقية</span>
+</div>
+<div class="space-y-3" id="todo-list">
+<label class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/40 cursor-pointer hover:border-primary/50 transition-all">
+<div class="flex items-center gap-3">
+<input class="w-5 h-5 rounded bg-surface-container-high border-outline-variant text-primary-container focus:ring-primary-container" type="checkbox"/>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">شراء حفاضات آدم مقاس 4</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">الأب • أولوية عالية</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary bg-surface-container-high px-2 py-1 rounded-lg border border-outline-variant/30">اليوم</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/40 cursor-pointer hover:border-primary/50 transition-all">
+<div class="flex items-center gap-3">
+<input class="w-5 h-5 rounded bg-surface-container-high border-outline-variant text-primary-container focus:ring-primary-container" type="checkbox"/>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">تحضير حقيبة الروضة لليلى</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">الأم • مساءً</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-high px-2 py-1 rounded-lg border border-outline-variant/30">غداً</span>
+</label>
+<label class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/40 cursor-pointer opacity-60">
+<div class="flex items-center gap-3">
+<input checked="" class="w-5 h-5 rounded bg-surface-container-high border-outline-variant text-primary-container focus:ring-primary-container" type="checkbox"/>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface line-through">تأكيد موعد طبيب الأسنان</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">تم الإنجاز</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-tertiary" data-icon="check_circle">check_circle</span>
+</label>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 pb-safe bg-surface-container-lowest/95 backdrop-blur-md border-t border-outline-variant/40">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="child_friendly">child_friendly</span>
+<span class="font-label-sm text-label-sm mt-0.5">الرعاية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+<span class="font-label-sm text-label-sm mt-0.5">السجل الطبي</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-label-sm text-label-sm mt-0.5">الميزانية</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-surface-container-high border border-primary/40 text-primary rounded-xl px-3 py-1.5 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="photo_library" style="font-variation-settings: 'FILL' 1;">photo_library</span>
+<span class="font-label-sm text-label-sm mt-0.5 font-bold">الذكريات</span>
+</a>
+</nav>
+<script>
+    function switchMainTab(tabId) {
+      document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.add('hidden'));
+      document.getElementById('tab-' + tabId).classList.remove('hidden');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-primary-container', 'text-on-primary-fixed');
+        btn.classList.add('bg-surface-container', 'text-on-surface-variant', 'border', 'border-outline-variant/40');
+        btn.setAttribute('aria-selected', 'false');
+      });
+
+      const activeBtn = document.getElementById('tab-btn-' + tabId);
+      activeBtn.classList.remove('bg-surface-container', 'text-on-surface-variant', 'border', 'border-outline-variant/40');
+      activeBtn.classList.add('bg-primary-container', 'text-on-primary-fixed');
+      activeBtn.setAttribute('aria-selected', 'true');
+    }
+
+    const memberData = {
+      adam: {
+        healthNext: 'تطعيم 9 أشهر • 15 رمضان',
+        healthWeight: '8.6 كجم',
+        healthTemp: '36.7 °م',
+        careLast: 'رضاعة طبيعية • قبل 45 دقيقة',
+        careSleep: '11.5 ساعة',
+        careCount: '6 مرات',
+        expenseTotal: '1,450 ر.س',
+        expensePercent: '72%',
+        memoryCount: '24 ذكرى',
+        memoryLatest: 'أول مرة يجلس بمفرده دون مساعدة!',
+        memoryDate: 'منذ 3 أيام • ألبوم العائلة'
+      },
+      layla: {
+        healthNext: 'فحص الأسنان الدوري • 22 رمضان',
+        healthWeight: '16.2 كجم',
+        healthTemp: '36.5 °م',
+        careLast: 'قراءة قصة ما قبل النوم • أمس',
+        careSleep: '9.5 ساعة',
+        careCount: '3 وجبات',
+        expenseTotal: '1,820 ر.س',
+        expensePercent: '60%',
+        memoryCount: '41 ذكرى',
+        memoryLatest: 'أول رسمة للعائلة كاملة بالألوان الذهبية',
+        memoryDate: 'منذ يومين • ألبوم ليلى'
+      },
+      father: {
+        healthNext: 'فحص شامل سنوي • 5 شوال',
+        healthWeight: '78 كجم',
+        healthTemp: '36.6 °م',
+        careLast: 'تنظيم جدول المهام الأسبوعي',
+        careSleep: '7 ساعات',
+        careCount: 'مكتمل',
+        expenseTotal: '3,200 ر.س',
+        expensePercent: '54%',
+        memoryCount: '18 ذكرى',
+        memoryLatest: 'نزهة عائلية مسائية في الحديقة',
+        memoryDate: 'الأسبوع الماضي • ألبوم العائلة'
+      },
+      mother: {
+        healthNext: 'متابعة الفيتامينات • 18 رمضان',
+        healthWeight: '62 كجم',
+        healthTemp: '36.6 °م',
+        careLast: 'تحديث السجل الطبي للأطفال',
+        careSleep: '7.5 ساعة',
+        careCount: 'مكتمل',
+        expenseTotal: '2,150 ر.س',
+        expensePercent: '48%',
+        memoryCount: '36 ذكرى',
+        memoryLatest: 'تدوين لحظات آدم الأولى في الدفتر',
+        memoryDate: 'أمس • ألبوم العائلة'
+      }
+    };
+
+    function selectMember(id) {
+      document.querySelectorAll('.member-btn').forEach(btn => {
+        btn.classList.remove('border-2', 'border-primary', 'bg-surface-container-high');
+        btn.classList.add('border', 'border-outline-variant/40', 'bg-surface-container-low');
+      });
+      const active = document.getElementById('member-' + id);
+      active.classList.remove('border', 'border-outline-variant/40', 'bg-surface-container-low');
+      active.classList.add('border-2', 'border-primary', 'bg-surface-container-high');
+
+      const d = memberData[id];
+      document.getElementById('health-next').textContent = d.healthNext;
+      document.getElementById('health-weight').textContent = d.healthWeight;
+      document.getElementById('health-temp').textContent = d.healthTemp;
+      document.getElementById('care-last').textContent = d.careLast;
+      document.getElementById('care-sleep').textContent = d.careSleep;
+      document.getElementById('care-count').textContent = d.careCount;
+      document.getElementById('expense-total').textContent = d.expenseTotal;
+      document.getElementById('expense-percent').textContent = d.expensePercent;
+      document.getElementById('expense-bar').style.width = d.expensePercent;
+      document.getElementById('memory-count').textContent = d.memoryCount;
+      document.getElementById('memory-latest').textContent = d.memoryLatest;
+      document.getElementById('memory-date').textContent = d.memoryDate;
+    }
+
+    function openQuickAddModal() {
+      switchMainTab('memories');
+    }
+  </script>
+</body></html>
