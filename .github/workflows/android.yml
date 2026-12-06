@@ -3,7 +3,9 @@ name: Build Android APK
 on:
   workflow_dispatch:
   push:
-    branches: [main, master]
+    branches:
+      - main
+      - master
 
 permissions:
   contents: read
@@ -11,6 +13,7 @@ permissions:
 jobs:
   build-apk:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
@@ -21,7 +24,7 @@ jobs:
           node-version: '22'
 
       - name: Setup Java
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
@@ -29,15 +32,21 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
+      - name: Install compatible Capacitor packages
+        run: npm install --legacy-peer-deps @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
+
       - name: Build web app
         run: npm run build
 
-      - name: Add Android platform
+      - name: Initialize Capacitor
+        run: npx cap init "My Sweet Baby" "com.xgotv0dev.mysweetbaby" --web-dir=dist
+
+      - name: Create Android platform
         run: |
-          npx cap add android
+          test -d android || npx cap add android
           npx cap sync android
 
-      - name: Build APK
+      - name: Build debug APK
         working-directory: android
         run: |
           chmod +x gradlew
@@ -49,3 +58,4 @@ jobs:
           name: My-Sweet-Baby-Android-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+          retention-days: 14
